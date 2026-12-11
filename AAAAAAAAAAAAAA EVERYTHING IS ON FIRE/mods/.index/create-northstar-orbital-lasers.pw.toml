@@ -1,0 +1,27 @@
+filename = 'create_northstar_orbital_lasers-0.3.jar'
+name = 'Create: Northstar - Orbital lasers'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'beta'
+x-prismlauncher-version-number = '0.3'
+
+[download]
+hash = '2fe05312afdd3546cde883b2ec0219483a708ee7b6c34ca0e2a02de07ecf7d4a0648659b56fa0ebc82bc00b3c982d6199ba4cb0c6b8a7c8a3fead6662931084a'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/WelRxhI5/versions/AfGcsbLj/create_northstar_orbital_lasers-0.3.jar'
+
+[update.modrinth]
+mod-id = 'WelRxhI5'
+version = 'AfGcsbLj'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'UZiq3QVW'
+type = 'REQUIRED'
+version = '8FzpoMGq'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'LNytGWDc'
+type = 'REQUIRED'
+version = 'NEb0yK69'

@@ -1,0 +1,25 @@
+filename = 'create-mekanism-crafting-1.0.0.jar'
+name = 'Create: Mekanism Crafting'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.0.0+mod'
+
+[download]
+hash = '0ffc8c1bbd21d61f5078fac18522dec357588c130d9afd19d20a177ff72c504f4023dd3231be4ed583da5dbe7f829b41a5d1d860690d714b0238c4f236281138'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/zmgmU8Z8/versions/TnvFSUXC/create-mekanism-crafting-1.0.0.jar'
+
+[update.modrinth]
+mod-id = 'zmgmU8Z8'
+version = 'TnvFSUXC'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'LNytGWDc'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'Ce6I4WUE'
+type = 'REQUIRED'
