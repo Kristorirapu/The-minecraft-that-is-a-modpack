@@ -1,0 +1,10 @@
+/locate biome minecraft:deep_cold_ocean
+/tp @s 323 72 18
+/locate biome minecraft:ocean
+/tp @s -212 71 -145
+/locate biome terralith:haze_mountain
+/locate biome minecraft:deep_cold_ocean
+/tp @s -286 106 1769
+/kill Kristorirapu
+/locate biome terralith:rocky_mountains
+/tp @s 786 175 -1510

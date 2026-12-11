@@ -1,0 +1,824 @@
+[00:23:22] [main/INFO]: ModLauncher running: args [--username, Kristorirapu, --version, 1.21.1, --gameDir, C:\Users\mauno\AppData\Roaming\ModrinthApp\profiles\AAAAAAAAAAAAAA EVERYTHING IS ON FIRE, --assetsDir, C:\Users\mauno\AppData\Roaming\ModrinthApp\meta\assets, --assetIndex, 17, --uuid, 91844094e6624213803cf792d8927ddf, --accessToken, ❄❄❄❄❄❄❄❄, --clientId, c4502edb-87c6-40cb-b595-64a280cf8906, --xuid, 0, --userType, msa, --versionType, release, --width, 854, --height, 480, --fml.neoForgeVersion, 21.1.268, --fml.fmlVersion, 4.0.45, --fml.mcVersion, 1.21.1, --fml.neoFormVersion, 20240808.144430, --launchTarget, forgeclient]
+[00:23:22] [main/INFO]: JVM identified as Azul Systems, Inc. OpenJDK 64-Bit Server VM 21.0.10+7-LTS
+[00:23:22] [main/INFO]: ModLauncher 11.0.5+main.901c6ea8 starting: java version 21.0.10 by Azul Systems, Inc.; OS Windows 11 arch amd64 version 10.0
+[00:23:22] [main/INFO]: Searching for graphics cards...
+[00:23:23] [main/INFO]: Found graphics adapter: AdapterInfo{vendor=NVIDIA, description='NVIDIA GeForce RTX 3060 Ti', adapterType=0x0000231B, openglIcdFilePath='C:\WINDOWS\System32\DriverStore\FileRepository\nvlei.inf_amd64_1b92ea71d80ebf6e\nvoglv64.dll', openglIcdVersion=32.0.16.2140}
+[00:23:23] [main/WARN]: Sodium has applied one or more workarounds to prevent crashes or other issues on your system: [NVIDIA_THREADED_OPTIMIZATIONS_BROKEN]
+[00:23:23] [main/WARN]: This is not necessarily an issue, but it may result in certain features or optimizations being disabled. You can sometimes fix these issues by upgrading your graphics driver.
+[00:23:23] [main/INFO]: Modifying process environment to apply workarounds for the NVIDIA graphics driver...
+[00:23:23] [main/INFO]: Loading ImmediateWindowProvider fmlearlywindow
+[00:23:23] [main/INFO]: Trying GL version 4.6
+[00:23:23] [main/INFO]: Requested GL version 4.6 got version 4.6
+[00:23:23] [main/INFO]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=union:/C:/Users/mauno/AppData/Roaming/ModrinthApp/meta/libraries/net/fabricmc/sponge-mixin/0.16.4+mixin.0.8.7/sponge-mixin-0.16.4+mixin.0.8.7.jar%23166!/ Service=ModLauncher Env=CLIENT
+[00:23:23] [pool-2-thread-1/INFO]: GL info: NVIDIA GeForce RTX 3060 Ti/PCIe/SSE2 GL version 4.6.0 NVIDIA 621.40, NVIDIA Corporation
+[00:23:24] [main/INFO]: Found mod file "client-1.21.1-20240808.144430-srg.jar" [locator: production client provider +net.neoforged:neoforge:21.1.268:client]
+[00:23:24] [main/INFO]: Found mod file "neoforge-21.1.268-universal.jar" [locator: PathBasedLocator[name=neoforge, paths=[C:\Users\mauno\AppData\Roaming\ModrinthApp\meta\libraries\net\neoforged\neoforge\21.1.268\neoforge-21.1.268-universal.jar]], reader: mod manifest]
+[00:23:24] [main/INFO]: Found mod file "net.caffeinemc.sodium-neoforge-0.8.13+mc1.21.1-mod.jar" [locator: net.caffeinemc.mods.sodium.service.SodiumServiceModLocator@1e34c607, reader: mod manifest]
+[00:23:24] [main/INFO]: Found mod file "fabric-rendering-data-attachment-v1-0.3.48+73761d2e19.jar" [locator: net.caffeinemc.mods.sodium.service.SodiumServiceModLocator@1e34c607, reader: mod manifest]
+[00:23:24] [main/INFO]: Found mod file "fabric-renderer-api-v1-3.4.1+9125b6dc19.jar" [locator: net.caffeinemc.mods.sodium.service.SodiumServiceModLocator@1e34c607, reader: mod manifest]
+[00:23:24] [main/INFO]: Found mod file "fabric-block-view-api-v2-1.0.10+9afaaf8c19.jar" [locator: net.caffeinemc.mods.sodium.service.SodiumServiceModLocator@1e34c607, reader: mod manifest]
+[00:23:24] [main/INFO]: Found mod file "fabric-api-base-0.4.42+d1308ded19.jar" [locator: net.caffeinemc.mods.sodium.service.SodiumServiceModLocator@1e34c607, reader: mod manifest]
+[00:23:24] [main/INFO]: Found mod file "architectury-13.0.12-neoforge.jar" [locator: {mods folder locator at C:\Users\mauno\AppData\Roaming\ModrinthApp\profiles\AAAAAAAAAAAAAA EVERYTHING IS ON FIRE\mods}, reader: mod manifest]
+[00:23:24] [main/INFO]: Found mod file "chefsdelight-1.0.6.jar" [locator: {mods folder locator at C:\Users\mauno\AppData\Roaming\ModrinthApp\profiles\AAAAAAAAAAAAAA EVERYTHING IS ON FIRE\mods}, reader: mod manifest]
+[00:23:24] [main/INFO]: Found mod file "copycats-3.0.11+mc.1.21.1-neoforge.jar" [locator: {mods folder locator at C:\Users\mauno\AppData\Roaming\ModrinthApp\profiles\AAAAAAAAAAAAAA EVERYTHING IS ON FIRE\mods}, reader: mod manifest]
+[00:23:24] [main/INFO]: Found mod file "create-1.21.1-6.0.10.jar" [locator: {mods folder locator at C:\Users\mauno\AppData\Roaming\ModrinthApp\profiles\AAAAAAAAAAAAAA EVERYTHING IS ON FIRE\mods}, reader: mod manifest]
+[00:23:24] [main/INFO]: Found mod file "create-aeronautics-bundled-1.21.1-1.3.3.jar" [locator: {mods folder locator at C:\Users\mauno\AppData\Roaming\ModrinthApp\profiles\AAAAAAAAAAAAAA EVERYTHING IS ON FIRE\mods}, reader: mod manifest]
+[00:23:24] [main/INFO]: Found mod file "create-central-kitchen-2.6.2b.jar" [locator: {mods folder locator at C:\Users\mauno\AppData\Roaming\ModrinthApp\profiles\AAAAAAAAAAAAAA EVERYTHING IS ON FIRE\mods}, reader: mod manifest]
+[00:23:24] [main/INFO]: Found mod file "create-enchantment-industry-2.4.2.jar" [locator: {mods folder locator at C:\Users\mauno\AppData\Roaming\ModrinthApp\profiles\AAAAAAAAAAAAAA EVERYTHING IS ON FIRE\mods}, reader: mod manifest]
+[00:23:24] [main/INFO]: Found mod file "create-new-age-1.2.0+neoforge-mc1.21.1.jar" [locator: {mods folder locator at C:\Users\mauno\AppData\Roaming\ModrinthApp\profiles\AAAAAAAAAAAAAA EVERYTHING IS ON FIRE\mods}, reader: mod manifest]
+[00:23:24] [main/INFO]: Found mod file "create_submarine-3.3.0.jar" [locator: {mods folder locator at C:\Users\mauno\AppData\Roaming\ModrinthApp\profiles\AAAAAAAAAAAAAA EVERYTHING IS ON FIRE\mods}, reader: mod manifest]
+[00:23:24] [main/INFO]: Found mod file "createaddition-1.7.2.jar" [locator: {mods folder locator at C:\Users\mauno\AppData\Roaming\ModrinthApp\profiles\AAAAAAAAAAAAAA EVERYTHING IS ON FIRE\mods}, reader: mod manifest]
+[00:23:24] [main/INFO]: Found mod file "createbetterfps-1.21.1-1.1.5.jar" [locator: {mods folder locator at C:\Users\mauno\AppData\Roaming\ModrinthApp\profiles\AAAAAAAAAAAAAA EVERYTHING IS ON FIRE\mods}, reader: mod manifest]
+[00:23:24] [main/INFO]: Found mod file "createdieselgenerators-1.21.1-1.3.16.jar" [locator: {mods folder locator at C:\Users\mauno\AppData\Roaming\ModrinthApp\profiles\AAAAAAAAAAAAAA EVERYTHING IS ON FIRE\mods}, reader: mod manifest]
+[00:23:24] [main/INFO]: Found mod file "CreateDragonsPlus-1.11.9.jar" [locator: {mods folder locator at C:\Users\mauno\AppData\Roaming\ModrinthApp\profiles\AAAAAAAAAAAAAA EVERYTHING IS ON FIRE\mods}, reader: mod manifest]
+[00:23:24] [main/INFO]: Found mod file "creategoggles-1.21.1-6.1.1-[NEOFORGE].jar" [locator: {mods folder locator at C:\Users\mauno\AppData\Roaming\ModrinthApp\profiles\AAAAAAAAAAAAAA EVERYTHING IS ON FIRE\mods}, reader: mod manifest]
+[00:23:24] [main/INFO]: Found mod file "delightlib-26.05.18-1.21-neoforge.jar" [locator: {mods folder locator at C:\Users\mauno\AppData\Roaming\ModrinthApp\profiles\AAAAAAAAAAAAAA EVERYTHING IS ON FIRE\mods}, reader: mod manifest]
+[00:23:24] [main/INFO]: Found mod file "FarmersDelight-1.21.1-1.3.4.jar" [locator: {mods folder locator at C:\Users\mauno\AppData\Roaming\ModrinthApp\profiles\AAAAAAAAAAAAAA EVERYTHING IS ON FIRE\mods}, reader: mod manifest]
+[00:23:24] [main/INFO]: Found mod file "interiors-1.21.1-neoforge-0.6.1.jar" [locator: {mods folder locator at C:\Users\mauno\AppData\Roaming\ModrinthApp\profiles\AAAAAAAAAAAAAA EVERYTHING IS ON FIRE\mods}, reader: mod manifest]
+[00:23:24] [main/INFO]: Found mod file "iris-flywheel-compat-NeoForge-2.4.0.jar" [locator: {mods folder locator at C:\Users\mauno\AppData\Roaming\ModrinthApp\profiles\AAAAAAAAAAAAAA EVERYTHING IS ON FIRE\mods}, reader: mod manifest]
+[00:23:24] [main/INFO]: Found mod file "iris-neoforge-1.8.14-beta.1+mc1.21.1.jar" [locator: {mods folder locator at C:\Users\mauno\AppData\Roaming\ModrinthApp\profiles\AAAAAAAAAAAAAA EVERYTHING IS ON FIRE\mods}, reader: mod manifest]
+[00:23:24] [main/INFO]: Found library file "kotlinforforge-5.13.0-all.jar" [locator: {mods folder locator at C:\Users\mauno\AppData\Roaming\ModrinthApp\profiles\AAAAAAAAAAAAAA EVERYTHING IS ON FIRE\mods}, reader: mod manifest]
+[00:23:24] [main/INFO]: Found mod file "lithostitched-1.8.1-neoforge-21.1.jar" [locator: {mods folder locator at C:\Users\mauno\AppData\Roaming\ModrinthApp\profiles\AAAAAAAAAAAAAA EVERYTHING IS ON FIRE\mods}, reader: mod manifest]
+[00:23:24] [main/INFO]: Found mod file "MoogsOceanStructures-universal-1.21-1.2.0.jar" [locator: {mods folder locator at C:\Users\mauno\AppData\Roaming\ModrinthApp\profiles\AAAAAAAAAAAAAA EVERYTHING IS ON FIRE\mods}, reader: mod manifest]
+[00:23:24] [main/INFO]: Found mod file "MoogsStructureLib-neoforge-1.21.1-4.1.0.jar" [locator: {mods folder locator at C:\Users\mauno\AppData\Roaming\ModrinthApp\profiles\AAAAAAAAAAAAAA EVERYTHING IS ON FIRE\mods}, reader: mod manifest]
+[00:23:24] [main/INFO]: Found mod file "moredelight-26.05.20a-1.21-neoforge.jar" [locator: {mods folder locator at C:\Users\mauno\AppData\Roaming\ModrinthApp\profiles\AAAAAAAAAAAAAA EVERYTHING IS ON FIRE\mods}, reader: mod manifest]
+[00:23:24] [main/INFO]: Found mod file "sable-neoforge-1.21.1-2.0.6.jar" [locator: {mods folder locator at C:\Users\mauno\AppData\Roaming\ModrinthApp\profiles\AAAAAAAAAAAAAA EVERYTHING IS ON FIRE\mods}, reader: mod manifest]
+[00:23:24] [main/INFO]: Found mod file "sliceanddice-4.3.4-neoforge.jar" [locator: {mods folder locator at C:\Users\mauno\AppData\Roaming\ModrinthApp\profiles\AAAAAAAAAAAAAA EVERYTHING IS ON FIRE\mods}, reader: mod manifest]
+[00:23:24] [main/INFO]: Found mod file "smart_bounds-1.1.0.jar" [locator: {mods folder locator at C:\Users\mauno\AppData\Roaming\ModrinthApp\profiles\AAAAAAAAAAAAAA EVERYTHING IS ON FIRE\mods}, reader: mod manifest]
+[00:23:24] [main/INFO]: Found mod file "tectonic-3.0.28-neoforge-21.1.jar" [locator: {mods folder locator at C:\Users\mauno\AppData\Roaming\ModrinthApp\profiles\AAAAAAAAAAAAAA EVERYTHING IS ON FIRE\mods}, reader: mod manifest]
+[00:23:24] [main/INFO]: Found mod file "Terralith_1.21.1_v2.6.2_Neoforge.jar" [locator: {mods folder locator at C:\Users\mauno\AppData\Roaming\ModrinthApp\profiles\AAAAAAAAAAAAAA EVERYTHING IS ON FIRE\mods}, reader: mod manifest]
+[00:23:24] [main/INFO]: Found mod file "tfmg-1.2.0.jar" [locator: {mods folder locator at C:\Users\mauno\AppData\Roaming\ModrinthApp\profiles\AAAAAAAAAAAAAA EVERYTHING IS ON FIRE\mods}, reader: mod manifest]
+[00:23:26] [main/WARN]: Attempted to select two dependency jars from JarJar which have the same identification: Nested Mod File  in Mod File: C:\Users\mauno\AppData\Roaming\ModrinthApp\profiles\AAAAAAAAAAAAAA EVERYTHING IS ON FIRE\mods\iris-flywheel-compat-NeoForge-2.4.0.jar and Nested Mod File  in Mod File: C:\Users\mauno\AppData\Roaming\ModrinthApp\profiles\AAAAAAAAAAAAAA EVERYTHING IS ON FIRE\mods\create-1.21.1-6.0.10.jar. Using Nested Mod File  in Mod File: C:\Users\mauno\AppData\Roaming\ModrinthApp\profiles\AAAAAAAAAAAAAA EVERYTHING IS ON FIRE\mods\iris-flywheel-compat-NeoForge-2.4.0.jar
+[00:23:26] [main/WARN]: Attempted to select a dependency jar for JarJar which was passed in as source: fabric_api_base. Using Mod File: 
+[00:23:26] [main/WARN]: Attempted to select a dependency jar for JarJar which was passed in as source: fabric_renderer_api_v1. Using Mod File: 
+[00:23:26] [main/WARN]: Attempted to select a dependency jar for JarJar which was passed in as source: lithostitched. Using Mod File: C:\Users\mauno\AppData\Roaming\ModrinthApp\profiles\AAAAAAAAAAAAAA EVERYTHING IS ON FIRE\mods\lithostitched-1.8.1-neoforge-21.1.jar
+[00:23:26] [main/WARN]: Attempted to select a dependency jar for JarJar which was passed in as source: fabric_block_view_api_v2. Using Mod File: 
+[00:23:26] [main/WARN]: Attempted to select a dependency jar for JarJar which was passed in as source: fabric_rendering_data_attachment_v1. Using Mod File: 
+[00:23:26] [main/INFO]: Found 32 dependencies adding them to mods collection
+[00:23:26] [main/INFO]: Found mod file "atmosphere-1.21.1-neoforge-1.0.18.jar" [parent: sliceanddice-4.3.4-neoforge.jar, locator: jarinjar, reader: mod manifest]
+[00:23:26] [main/INFO]: Found gamelibrary file "mixinextras-neoforge-0.5.5.jar" [parent: neoforge-21.1.268-universal.jar, locator: jarinjar, reader: mod manifest]
+[00:23:26] [main/INFO]: Found gamelibrary file "dev.ryanhcode.sable.sable-sable_rapier-1.21.1-2.0.6.jar" [parent: sable-neoforge-1.21.1-2.0.6.jar, locator: jarinjar, reader: mod manifest]
+[00:23:26] [main/INFO]: Found library file "glsl-processor-0.2.3.jar" [parent: veil-neoforge-1.21.1-4.3.2.jar, locator: jarinjar]
+[00:23:26] [main/INFO]: Found mod file "ponder-neoforge-1.0.82+mc1.21.1.jar" [parent: create-1.21.1-6.0.10.jar, locator: jarinjar, reader: mod manifest]
+[00:23:26] [main/INFO]: Found library file "net.neoforged.neoforge-coremods-21.1.268.jar" [parent: neoforge-21.1.268-universal.jar, locator: jarinjar, reader: mod manifest]
+[00:23:26] [main/INFO]: Found library file "json5-java-3.0.0.jar" [parent: apollib-1.2.0-neoforge-21.1.jar, locator: jarinjar]
+[00:23:26] [main/INFO]: Found library file "thedarkcolour.kfflang-5.13.0.jar" [parent: kotlinforforge-5.13.0-all.jar, locator: jarinjar, reader: mod manifest]
+[00:23:26] [main/INFO]: Found gamelibrary file "thedarkcolour.kfflib-5.13.0.jar" [parent: kotlinforforge-5.13.0-all.jar, locator: jarinjar, reader: mod manifest]
+[00:23:26] [main/INFO]: Found mod file "dev.eriksonn.aeronautics.aeronautics-neoforge-1.21.1-1.3.3.jar" [parent: create-aeronautics-bundled-1.21.1-1.3.3.jar, locator: jarinjar, reader: mod manifest]
+[00:23:26] [main/INFO]: Found library file "jcpp-1.4.14.jar" [parent: iris-neoforge-1.8.14-beta.1+mc1.21.1.jar, locator: jarinjar]
+[00:23:26] [main/INFO]: Found mod file "apollib-1.2.0-neoforge-21.1.jar" [parent: lithostitched-1.8.1-neoforge-21.1.jar, locator: jarinjar, reader: mod manifest]
+[00:23:26] [main/INFO]: Found library file "glsl-transformer-3.0.0-pre3.jar" [parent: iris-neoforge-1.8.14-beta.1+mc1.21.1.jar, locator: jarinjar]
+[00:23:26] [main/INFO]: Found mod file "thedarkcolour.kffmod-5.13.0.jar" [parent: kotlinforforge-5.13.0-all.jar, locator: jarinjar, reader: mod manifest]
+[00:23:26] [main/INFO]: Found library file "kotlin-reflect-2.4.21.jar" [parent: kotlinforforge-5.13.0-all.jar, locator: jarinjar]
+[00:23:26] [main/INFO]: Found library file "kotlin-stdlib-2.4.21.jar" [parent: kotlinforforge-5.13.0-all.jar, locator: jarinjar]
+[00:23:26] [main/INFO]: Found mod file "neoforge.jar" [parent: iris-flywheel-compat-NeoForge-2.4.0.jar, locator: jarinjar, reader: mod manifest]
+[00:23:26] [main/INFO]: Found mod file "sable-companion-common-1.21.1-1.6.0.jar" [parent: sliceanddice-4.3.4-neoforge.jar, locator: jarinjar, reader: mod manifest]
+[00:23:26] [main/INFO]: Found library file "kotlinx-coroutines-core-jvm-1.11.0.jar" [parent: kotlinforforge-5.13.0-all.jar, locator: jarinjar]
+[00:23:26] [main/INFO]: Found mod file "veil-neoforge-1.21.1-4.3.2.jar" [parent: sable-neoforge-1.21.1-2.0.6.jar, locator: jarinjar, reader: mod manifest]
+[00:23:26] [main/INFO]: Found mod file "dev.simulated_team.simulated.simulated-neoforge-1.21.1-1.3.3.jar" [parent: create-aeronautics-bundled-1.21.1-1.3.3.jar, locator: jarinjar, reader: mod manifest]
+[00:23:26] [main/INFO]: Found library file "kotlinx-coroutines-jdk8-1.11.0.jar" [parent: kotlinforforge-5.13.0-all.jar, locator: jarinjar]
+[00:23:26] [main/INFO]: Found mod file "conditional-mixin-neoforge-0.6.4.jar" [parent: create-enchantment-industry-2.4.2.jar, locator: jarinjar, reader: mod manifest]
+[00:23:26] [main/INFO]: Found library file "kotlin-stdlib-jdk7-2.4.21.jar" [parent: kotlinforforge-5.13.0-all.jar, locator: jarinjar]
+[00:23:26] [main/INFO]: Found library file "kotlin-stdlib-jdk8-2.4.21.jar" [parent: kotlinforforge-5.13.0-all.jar, locator: jarinjar]
+[00:23:26] [main/INFO]: Found mod file "p19vrgc2-1.2.12-neoforge-mc1.21.1.jar" [parent: create_submarine-3.3.0.jar, locator: jarinjar, reader: mod manifest]
+[00:23:26] [main/INFO]: Found library file "molang-compiler-3.1.1.19.jar" [parent: veil-neoforge-1.21.1-4.3.2.jar, locator: jarinjar]
+[00:23:26] [main/INFO]: Found library file "kotlinx-serialization-core-jvm-1.13.0.jar" [parent: kotlinforforge-5.13.0-all.jar, locator: jarinjar]
+[00:23:26] [main/INFO]: Found gamelibrary file "Registrate-MC1.21-1.3.0+67.jar" [parent: create-1.21.1-6.0.10.jar, locator: jarinjar, reader: mod manifest]
+[00:23:26] [main/INFO]: Found library file "kotlinx-serialization-json-jvm-1.13.0.jar" [parent: kotlinforforge-5.13.0-all.jar, locator: jarinjar]
+[00:23:26] [main/INFO]: Found mod file "dev.ryanhcode.offroad.offroad-neoforge-1.21.1-1.3.3.jar" [parent: create-aeronautics-bundled-1.21.1-1.3.3.jar, locator: jarinjar, reader: mod manifest]
+[00:23:26] [main/INFO]: Found mod file "esl-neoforge-1.21.1-1.0.3+neoforge-mc1.21.1.jar" [parent: create-new-age-1.2.0+neoforge-mc1.21.1.jar, locator: jarinjar, reader: mod manifest]
+[00:23:26] [main/INFO]: 
+     Mod List:
+		Name Version (Mod Id)
+
+		Apollib 1.2.0 (apollib)
+		Architectury 13.0.12 (architectury)
+		Atmosphere 1.0.18 (atmosphere)
+		Chefs Delight 1.0.6 (chefsdelight)
+		conditional mixin 0.6.4 (conditional_mixin)
+		Create 6.0.10 (create)
+		Create Aeronautics 1.3.3 (aeronautics)
+		Create Aeronautics 1.3.3 (aeronautics_bundled)
+		Create Crafts & Additions 1.7.2 (createaddition)
+		Create Deep Seas 3.3.0 (create_submarine)
+		Create Diesel Generators 1.21.1-1.3.16 (createdieselgenerators)
+		Create Goggles 6.1.1 (creategoggles)
+		Create Offroad 1.3.3 (offroad)
+		Create Simulated 1.3.3 (simulated)
+		Create Slice & Dice 4.3.4 (sliceanddice)
+		Create: Central Kitchen 2.6.2b (create_central_kitchen)
+		Create: Copycats+ 3.0.11+mc.1.21.1-neoforge (copycats)
+		Create: Dragons Plus 1.11.9 (create_dragons_plus)
+		Create: Enchantment Industry 2.4.2 (create_enchantment_industry)
+		Create: Interiors 0.6.1 (interiors)
+		Create: New Age 1.2.0+mc1.21.1 (create_new_age)
+		Create: Smart Bounds 1.1.0 (smart_bounds)
+		Create: The Factory Must Grow 1.2.0 (tfmg)
+		CreateBetterFps 1.1.5 (createbetterfps)
+		Delight Lib 26.05.18-1.21-neoforge (delightlib)
+		ESL 1.0.3 (esl)
+		Farmer's Delight 1.3.4 (farmersdelight)
+		Flywheel 1.0.6 (flywheel)
+		Forgified Fabric API Base 0.4.42+d1308ded19 (fabric_api_base)
+		Forgified Fabric BlockView API (v2) 1.0.10+9afaaf8c19 (fabric_block_view_api_v2)
+		Forgified Fabric Renderer API (v1) 3.4.1+9125b6dc19 (fabric_renderer_api_v1)
+		Forgified Fabric Rendering Data Attachment (v1) 0.3.48+73761d2e19 (fabric_rendering_data_attachment_v1)
+		Fusion 1.2.12 (fusion)
+		Iris 1.8.14-beta.1+mc1.21.1 (iris)
+		Iris Flywheel Compat 2.4.0 (irisflw)
+		Kotlin For Forge 5.13.0 (kotlinforforge)
+		Lithostitched 1.8.1 (lithostitched)
+		Minecraft 1.21.1 (minecraft)
+		Moog's Structure Lib 4.1.0 (moogs_structures)
+		MoogsOceanStructures 1.2.0 (mos)
+		More Delight 26.05.20a-1.21-neoforge (moredelight)
+		NeoForge 21.1.268 (neoforge)
+		Ponder 1.0.82+mc1.21.1 (ponder)
+		Sable 2.0.6 (sable)
+		Sable Companion 1.6.0 (sablecompanion)
+		Sodium 0.8.13+mc1.21.1 (sodium)
+		Tectonic 3.0.28 (tectonic)
+		Terralith 2.6.2 (terralith)
+		Veil 4.3.2 (veil)
+[00:23:26] [main/ERROR]: Access transformer file accesstransformer.cfg provided by mod irisflw does not exist!
+[00:23:27] [main/INFO]: Compatibility level set to JAVA_17
+[00:23:27] [main/INFO]: Compatibility level set to JAVA_21
+[00:23:27] [main/INFO]: Launching target 'forgeclient' with arguments [--version, 1.21.1, --gameDir, C:\Users\mauno\AppData\Roaming\ModrinthApp\profiles\AAAAAAAAAAAAAA EVERYTHING IS ON FIRE, --assetsDir, C:\Users\mauno\AppData\Roaming\ModrinthApp\meta\assets, --uuid, 91844094e6624213803cf792d8927ddf, --username, Kristorirapu, --assetIndex, 17, --accessToken, ❄❄❄❄❄❄❄❄, --clientId, c4502edb-87c6-40cb-b595-64a280cf8906, --xuid, 0, --userType, msa, --versionType, release, --width, 854, --height, 480]
+[00:23:28] [main/WARN]: Reference map 'aeronautics.refmap.json' for aeronautics.mixins.json could not be read. If this is a development environment you can ignore this message
+[00:23:28] [main/WARN]: Reference map 'iris.refmap.json' for mixins.iris.json could not be read. If this is a development environment you can ignore this message
+[00:23:28] [main/WARN]: Reference map 'iris.refmap.json' for mixins.iris.fantastic.json could not be read. If this is a development environment you can ignore this message
+[00:23:28] [main/WARN]: Reference map 'iris.refmap.json' for mixins.iris.vertexformat.json could not be read. If this is a development environment you can ignore this message
+[00:23:28] [main/WARN]: Reference map 'iris.refmap.json' for iris-batched-entity-rendering.mixins.json could not be read. If this is a development environment you can ignore this message
+[00:23:28] [main/WARN]: Reference map 'iris.refmap.json' for mixins.iris.compat.sodium.json could not be read. If this is a development environment you can ignore this message
+[00:23:28] [main/WARN]: Reference map 'simulated.refmap.json' for simulated.mixins.json could not be read. If this is a development environment you can ignore this message
+[00:23:28] [main/WARN]: Reference map 'createdieselgenerators.refmap.json' for createdieselgenerators.mixins.json could not be read. If this is a development environment you can ignore this message
+[00:23:28] [main/WARN]: Reference map 'createbetterfps.refmap.json' for createbetterfps.mixins.json could not be read. If this is a development environment you can ignore this message
+[00:23:28] [main/INFO]: Loaded configuration file for Sodium: 45 options available, 1 override(s) found
+[00:23:28] [main/WARN]: Reference map 'tfmg.refmap.json' for tfmg.mixins.json could not be read. If this is a development environment you can ignore this message
+[00:23:28] [main/WARN]: Reference map 'offroad.refmap.json' for offroad.mixins.json could not be read. If this is a development environment you can ignore this message
+[00:23:28] [main/WARN]: Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message
+[00:23:28] [main/INFO]: Using Sodium renderer mixins
+[00:23:28] [main/INFO]: Using Sodium renderer mixins
+[00:23:29] [main/WARN]: Error loading class: com/portingdeadmods/cable_facades/events/GameClientEvents$2 (java.lang.ClassNotFoundException: com.portingdeadmods.cable_facades.events.GameClientEvents$2)
+[00:23:29] [main/WARN]: Error loading class: com/direwolf20/justdirethings/client/renderers/OurRenderTypes (java.lang.ClassNotFoundException: com.direwolf20.justdirethings.client.renderers.OurRenderTypes)
+[00:23:29] [main/WARN]: Error loading class: mekanism/client/render/entity/RenderFlame (java.lang.ClassNotFoundException: mekanism.client.render.entity.RenderFlame)
+[00:23:29] [main/WARN]: Error loading class: mekanism/client/render/armor/MekaSuitArmor (java.lang.ClassNotFoundException: mekanism.client.render.armor.MekaSuitArmor)
+[00:23:29] [main/WARN]: Error loading class: mekanism/client/render/lib/effect/BillboardingEffectRenderer (java.lang.ClassNotFoundException: mekanism.client.render.lib.effect.BillboardingEffectRenderer)
+[00:23:29] [main/WARN]: Error loading class: blusunrize/immersiveengineering/client/utils/IEGLShaders (java.lang.ClassNotFoundException: blusunrize.immersiveengineering.client.utils.IEGLShaders)
+[00:23:29] [main/WARN]: Force-disabling mixin 'features.render.world.sky.ClientLevelMixin' as rule 'mixin.features.render.world.sky' (added by mods [iris]) disables it and children
+[00:23:29] [main/WARN]: Force-disabling mixin 'features.render.world.sky.FogRendererMixin' as rule 'mixin.features.render.world.sky' (added by mods [iris]) disables it and children
+[00:23:29] [main/WARN]: Force-disabling mixin 'features.render.world.sky.LevelRendererMixin' as rule 'mixin.features.render.world.sky' (added by mods [iris]) disables it and children
+[00:23:31] [main/WARN]: Error loading class: io/github/cotrin8672/cem/content/block/harvester/EnchantableHarvesterMovementBehaviour (java.lang.ClassNotFoundException: io.github.cotrin8672.cem.content.block.harvester.EnchantableHarvesterMovementBehaviour)
+[00:23:31] [main/WARN]: @Mixin target io.github.cotrin8672.cem.content.block.harvester.EnchantableHarvesterMovementBehaviour was not found sliceanddice.mixins.json:EnchantableHarvesterMovementBehaviourMixin from mod sliceanddice
+[00:23:32] [main/WARN]: Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org.jetbrains.annotations.ApiStatus$ScheduledForRemoval)
+[00:23:32] [main/INFO]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
+[08Dec2026 00:23:35.795] [Datafixer Bootstrap/INFO] [com.mojang.datafixers.DataFixerBuilder/]: 229 Datafixer optimizations took 562 milliseconds
+[08Dec2026 00:23:43.755] [Render thread/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/mauno/AppData/Roaming/ModrinthApp/meta/libraries/net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-srg.jar%23222!/assets/.mcassetsroot' uses unexpected schema
+[08Dec2026 00:23:43.756] [Render thread/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/mauno/AppData/Roaming/ModrinthApp/meta/libraries/net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-srg.jar%23222!/data/.mcassetsroot' uses unexpected schema
+[08Dec2026 00:23:43.840] [Render thread/INFO] [com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService/]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[08Dec2026 00:23:43.866] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Setting user: Kristorirapu
+[08Dec2026 00:23:44.107] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Backend library: LWJGL version 3.3.3+5
+[08Dec2026 00:23:44.214] [Render thread/INFO] [com.mojang.blaze3d.platform.Window/]: OpenGL Vendor: NVIDIA Corporation
+[08Dec2026 00:23:44.214] [Render thread/INFO] [com.mojang.blaze3d.platform.Window/]: OpenGL Renderer: NVIDIA GeForce RTX 3060 Ti/PCIe/SSE2
+[08Dec2026 00:23:44.215] [Render thread/INFO] [com.mojang.blaze3d.platform.Window/]: OpenGL Version: 4.6.0 NVIDIA 621.40
+[08Dec2026 00:23:44.219] [Render thread/INFO] [Sodium-NvidiaWorkarounds/]: Modifying OpenGL context to apply workarounds for the NVIDIA graphics driver...
+[08Dec2026 00:23:44.220] [Render thread/INFO] [Sodium-NvidiaWorkarounds/]: Enabling GL_DEBUG_OUTPUT_SYNCHRONOUS to force the NVIDIA driver to disable threaded command submission
+[08Dec2026 00:23:44.672] [Render thread/INFO] [Iris/]: Debug functionality is disabled.
+[08Dec2026 00:23:44.696] [Render thread/INFO] [Iris/]: OpenGL 4.5 detected, enabling DSA.
+[08Dec2026 00:23:44.699] [ForkJoinPool.commonPool-worker-2/WARN] [Iris/]: [Iris Update Check] This version doesn't have an update index, skipping.
+[08Dec2026 00:23:44.774] [Render thread/INFO] [Iris/]: Shaders are disabled because no valid shaderpack is selected
+[08Dec2026 00:23:45.240] [modloading-worker-0/INFO] [Veil/]: Veil is initializing.
+[08Dec2026 00:23:45.341] [modloading-worker-0/INFO] [com.axperty.delightlib.api.DelightAddon/]: Delight Lib initialized for: moredelight
+[08Dec2026 00:23:45.360] [modloading-worker-0/INFO] [org.antarcticgardens.cna.CreateNewAge/]: Hello 1.21.1 Create!
+[08Dec2026 00:23:45.364] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.door.CopycatDoorBlock
+[08Dec2026 00:23:45.364] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.door.CopycatDoorBlock
+[08Dec2026 00:23:45.364] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.door.CopycatDoorBlock
+[08Dec2026 00:23:45.364] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useWithoutItem in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.door.CopycatDoorBlock
+[08Dec2026 00:23:45.373] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.fluid_pipe.CopycatGlassFluidPipeBlock
+[08Dec2026 00:23:45.373] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.fluid_pipe.CopycatGlassFluidPipeBlock
+[08Dec2026 00:23:45.373] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.fluid_pipe.CopycatGlassFluidPipeBlock
+[08Dec2026 00:23:45.373] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useWithoutItem in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.fluid_pipe.CopycatGlassFluidPipeBlock
+[08Dec2026 00:23:45.390] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.sliding_door.CopycatSlidingDoorBlock
+[08Dec2026 00:23:45.391] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.sliding_door.CopycatSlidingDoorBlock
+[08Dec2026 00:23:45.391] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.sliding_door.CopycatSlidingDoorBlock
+[08Dec2026 00:23:45.391] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useWithoutItem in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.sliding_door.CopycatSlidingDoorBlock
+[08Dec2026 00:23:45.443] [modloading-worker-0/INFO] [net.neoforged.neoforge.common.NeoForgeMod/NEOFORGE-MOD]: NeoForge mod loading, version 21.1.268, for MC 1.21.1
+[08Dec2026 00:23:45.446] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-neoforge.mixins.json:foundation.copycat.multistate.MultiStateCopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.foundation.copycat.multistate.MultiStateCopycatBlock
+[08Dec2026 00:23:45.446] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-neoforge.mixins.json:foundation.copycat.multistate.MultiStateCopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.foundation.copycat.multistate.MultiStateCopycatBlock
+[08Dec2026 00:23:45.446] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-neoforge.mixins.json:foundation.copycat.multistate.MultiStateCopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.foundation.copycat.multistate.MultiStateCopycatBlock
+[08Dec2026 00:23:45.446] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useWithoutItem in copycats-neoforge.mixins.json:foundation.copycat.multistate.MultiStateCopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.foundation.copycat.multistate.MultiStateCopycatBlock
+[08Dec2026 00:23:45.682] [modloading-worker-0/INFO] [irisflw/]: IrisFLW backends initialized: dev.engine_room.flywheel.lib.backend.SimpleBackend@a0e6cfd
+[08Dec2026 00:23:46.261] [modloading-worker-0/INFO] [com.axperty.delightlib.DelightLib/]: Delight Lib loaded
+[08Dec2026 00:23:46.428] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.foundation.copycat.CCCopycatBlock
+[08Dec2026 00:23:46.428] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.foundation.copycat.CCCopycatBlock
+[08Dec2026 00:23:46.428] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.foundation.copycat.CCCopycatBlock
+[08Dec2026 00:23:46.428] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useWithoutItem in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.foundation.copycat.CCCopycatBlock
+[08Dec2026 00:23:46.620] [modloading-worker-0/INFO] [com.simibubi.create.Create/]: Create 6.0.10 initializing! Commit hash: ac0c444d9828da3453ae8cc65338e8de063286fb
+[08Dec2026 00:23:46.829] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.button.CopycatButtonBlock
+[08Dec2026 00:23:46.829] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.button.CopycatButtonBlock
+[08Dec2026 00:23:46.830] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.button.CopycatButtonBlock
+[08Dec2026 00:23:46.830] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useWithoutItem in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.button.CopycatButtonBlock
+[08Dec2026 00:23:46.966] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.fence.CopycatFenceBlock
+[08Dec2026 00:23:46.967] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.fence.CopycatFenceBlock
+[08Dec2026 00:23:46.967] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.fence.CopycatFenceBlock
+[08Dec2026 00:23:46.967] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useWithoutItem in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.fence.CopycatFenceBlock
+[08Dec2026 00:23:47.021] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.fence_gate.CopycatFenceGateBlock
+[08Dec2026 00:23:47.021] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.fence_gate.CopycatFenceGateBlock
+[08Dec2026 00:23:47.022] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.fence_gate.CopycatFenceGateBlock
+[08Dec2026 00:23:47.022] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useWithoutItem in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.fence_gate.CopycatFenceGateBlock
+[08Dec2026 00:23:47.187] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.ladder.CopycatLadderBlock
+[08Dec2026 00:23:47.187] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.ladder.CopycatLadderBlock
+[08Dec2026 00:23:47.188] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.ladder.CopycatLadderBlock
+[08Dec2026 00:23:47.188] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useWithoutItem in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.ladder.CopycatLadderBlock
+[08Dec2026 00:23:47.273] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.pressure_plate.CopycatPressurePlateBlock
+[08Dec2026 00:23:47.273] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.pressure_plate.CopycatPressurePlateBlock
+[08Dec2026 00:23:47.273] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.pressure_plate.CopycatPressurePlateBlock
+[08Dec2026 00:23:47.273] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useWithoutItem in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.pressure_plate.CopycatPressurePlateBlock
+[08Dec2026 00:23:47.379] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.pressure_plate.CopycatWeightedPressurePlate
+[08Dec2026 00:23:47.380] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.pressure_plate.CopycatWeightedPressurePlate
+[08Dec2026 00:23:47.380] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.pressure_plate.CopycatWeightedPressurePlate
+[08Dec2026 00:23:47.380] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useWithoutItem in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.pressure_plate.CopycatWeightedPressurePlate
+[08Dec2026 00:23:47.518] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.stairs.CopycatStairsBlock
+[08Dec2026 00:23:47.518] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.stairs.CopycatStairsBlock
+[08Dec2026 00:23:47.518] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.stairs.CopycatStairsBlock
+[08Dec2026 00:23:47.518] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useWithoutItem in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.stairs.CopycatStairsBlock
+[08Dec2026 00:23:47.599] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.trapdoor.CopycatTrapdoorBlock
+[08Dec2026 00:23:47.600] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.trapdoor.CopycatTrapdoorBlock
+[08Dec2026 00:23:47.600] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.trapdoor.CopycatTrapdoorBlock
+[08Dec2026 00:23:47.600] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useWithoutItem in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.trapdoor.CopycatTrapdoorBlock
+[08Dec2026 00:23:47.704] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.wall.CopycatWallBlock
+[08Dec2026 00:23:47.704] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.wall.CopycatWallBlock
+[08Dec2026 00:23:47.704] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.wall.CopycatWallBlock
+[08Dec2026 00:23:47.704] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useWithoutItem in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.wall.CopycatWallBlock
+[08Dec2026 00:23:47.839] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.shaft.CopycatShaftBlock
+[08Dec2026 00:23:47.839] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.shaft.CopycatShaftBlock
+[08Dec2026 00:23:47.840] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.shaft.CopycatShaftBlock
+[08Dec2026 00:23:47.840] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useWithoutItem in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.shaft.CopycatShaftBlock
+[08Dec2026 00:23:47.898] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-neoforge.mixins.json:foundation.copycat.multistate.MultiStateCopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.cogwheel.CopycatCogWheelBlock
+[08Dec2026 00:23:47.898] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-neoforge.mixins.json:foundation.copycat.multistate.MultiStateCopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.cogwheel.CopycatCogWheelBlock
+[08Dec2026 00:23:47.898] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-neoforge.mixins.json:foundation.copycat.multistate.MultiStateCopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.cogwheel.CopycatCogWheelBlock
+[08Dec2026 00:23:47.898] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useWithoutItem in copycats-neoforge.mixins.json:foundation.copycat.multistate.MultiStateCopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.cogwheel.CopycatCogWheelBlock
+[08Dec2026 00:23:47.949] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.fluid_pipe.CopycatFluidPipeBlock
+[08Dec2026 00:23:47.949] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.fluid_pipe.CopycatFluidPipeBlock
+[08Dec2026 00:23:47.950] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.fluid_pipe.CopycatFluidPipeBlock
+[08Dec2026 00:23:47.950] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useWithoutItem in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.fluid_pipe.CopycatFluidPipeBlock
+[08Dec2026 00:23:48.074] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.pane.CopycatPaneBlock
+[08Dec2026 00:23:48.074] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.pane.CopycatPaneBlock
+[08Dec2026 00:23:48.074] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.pane.CopycatPaneBlock
+[08Dec2026 00:23:48.074] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useWithoutItem in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.pane.CopycatPaneBlock
+[08Dec2026 00:23:48.172] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method onLoad in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockEntityMixin from mod copycats because it already exists in com.copycatsplus.copycats.foundation.copycat.CCCopycatBlockEntity
+[08Dec2026 00:23:48.185] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method onLoad in copycats-neoforge.mixins.json:foundation.copycat.multistate.MultiStateCopycatBlockEntityMixin from mod copycats because it already exists in com.copycatsplus.copycats.foundation.copycat.multistate.MultiStateCopycatBlockEntity
+[08Dec2026 00:23:48.206] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method onLoad in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockEntityMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.shaft.CopycatShaftBlockEntity
+[08Dec2026 00:23:48.223] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method onLoad in copycats-neoforge.mixins.json:foundation.copycat.multistate.MultiStateCopycatBlockEntityMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.cogwheel.CopycatCogWheelBlockEntity
+[08Dec2026 00:23:48.232] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method onLoad in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockEntityMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.fluid_pipe.CopycatFluidPipeBlockEntity
+[08Dec2026 00:23:48.241] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method onLoad in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockEntityMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.fluid_pipe.CopycatStraightPipeBlockEntity
+[08Dec2026 00:23:48.256] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method onLoad in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockEntityMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.sliding_door.CopycatSlidingDoorBlockEntity
+[08Dec2026 00:23:49.017] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method onLoad in copycats-common.mixins.json:foundation.copycat.CopycatBlockEntityMixin from mod copycats because it already exists in com.simibubi.create.content.decoration.copycat.CopycatBlockEntity
+[08Dec2026 00:23:49.429] [modloading-worker-0/INFO] [thedarkcolour.kotlinforforge.neoforge.test.KotlinForForge/]: Kotlin For Forge Enabled!
+[08Dec2026 00:23:49.844] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-common.mixins.json:copycat.step.CopycatStepBlockMixin from mod copycats because it already exists in com.simibubi.create.content.decoration.copycat.CopycatStepBlock
+[08Dec2026 00:23:49.861] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-common.mixins.json:copycat.panel.CopycatPanelBlockMixin from mod copycats because it already exists in com.simibubi.create.content.decoration.copycat.CopycatPanelBlock
+[08Dec2026 00:23:49.861] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-common.mixins.json:copycat.panel.CopycatPanelBlockMixin from mod copycats because it already exists in com.simibubi.create.content.decoration.copycat.CopycatPanelBlock
+[08Dec2026 00:23:49.861] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-common.mixins.json:copycat.panel.CopycatPanelBlockMixin from mod copycats because it already exists in com.simibubi.create.content.decoration.copycat.CopycatPanelBlock
+[08Dec2026 00:23:52.038] [modloading-worker-0/INFO] [creategoggles/]: CreateGoggles init
+[08Dec2026 00:23:52.039] [modloading-worker-0/INFO] [Create: Interiors/]: Create: Interiors v0.6.1 initializing! Create version: 6.0.10 on platform: NeoForge
+[08Dec2026 00:23:52.046] [modloading-worker-0/INFO] [creategoggles/]: cgitems
+[08Dec2026 00:23:52.076] [modloading-worker-0/INFO] [creategoggles/]: cgblockentities
+[08Dec2026 00:23:52.081] [modloading-worker-0/INFO] [creategoggles/]: ResourceKey[minecraft:trim_pattern / creategoggles:goggle]
+[08Dec2026 00:23:52.081] [modloading-worker-0/INFO] [creategoggles/]: ResourceKey[minecraft:trim_material / creategoggles:goggle_material]
+[08Dec2026 00:23:52.081] [modloading-worker-0/INFO] [creategoggles/]: ResourceKey[minecraft:root / minecraft:trim_pattern]
+[08Dec2026 00:23:52.109] [modloading-worker-0/INFO] [creategoggles/]: CGItemModifiers register false
+[08Dec2026 00:23:52.125] [modloading-worker-0/INFO] [dev.ryanhcode.sable.Sable/]: Sable loaded!
+[08Dec2026 00:23:52.139] [modloading-worker-0/INFO] [creategoggles/]: CreateGogglesForge init
+[08Dec2026 00:23:52.176] [modloading-worker-0/WARN] [dev.ryanhcode.sable.Sable/]: NOTE: Sable is loaded with Flywheel. Sable contains extensive shader overrides and a full light-storage replacement. Expect this to cause compatibility issues. If issues arise, please report them to the Sable issue tracker (https://github.com/ryanhcode/sable/issues) instead of the Flywheel issue tracker.
+[08Dec2026 00:23:52.563] [modloading-worker-0/INFO] [com.maxenonyme.AbyssDimension.CreateAbyss/]: Create Abyss is in development, content disabled in production
+[08Dec2026 00:23:53.094] [modloading-sync-worker/INFO] [com.drmangotea.tfmg.TFMG/]: [TFMG Remapper] Remapped 0 fluids
+[08Dec2026 00:23:55.438] [modloading-sync-worker/INFO] [com.drmangotea.tfmg.TFMG/]: [TFMG Remapper] Remapped 5 blocks
+[08Dec2026 00:23:56.543] [modloading-sync-worker/INFO] [com.drmangotea.tfmg.TFMG/]: [TFMG Remapper] Remapped 5 items
+[08Dec2026 00:24:01.308] [Render thread/INFO] [Veil/]: GL Debug supported
+[08Dec2026 00:24:01.772] [Render thread/INFO] [Iris/]: Hardware information:
+[08Dec2026 00:24:01.772] [Render thread/INFO] [Iris/]: CPU: 16x AMD Ryzen 7 3700X 8-Core Processor 
+[08Dec2026 00:24:01.772] [Render thread/INFO] [Iris/]: GPU: NVIDIA GeForce RTX 3060 Ti/PCIe/SSE2 (Supports OpenGL 4.6.0 NVIDIA 621.40)
+[08Dec2026 00:24:01.773] [Render thread/INFO] [Iris/]: OS: Windows 11 (10.0)
+[08Dec2026 00:24:02.613] [Render thread/INFO] [net.minecraft.server.packs.resources.ReloadableResourceManager/]: Reloading ResourceManager: vanilla, mod_resources, mod/sodium, mod/atmosphere, mod/fabric_renderer_api_v1, mod/irisflw, mod/copycats, mod/mos, mod/lithostitched, mod/aeronautics, mod/aeronautics_bundled, mod/apollib, mod/neoforge, mod/fabric_block_view_api_v2, mod/iris, mod/veil, mod/simulated, mod/createdieselgenerators, mod/create_new_age, mod/terralith, mod/fusion, mod/createbetterfps, mod/moredelight, mod/tfmg, mod/offroad, mod/tectonic, mod/farmersdelight, mod/chefsdelight, mod/fabric_api_base, mod/kotlinforforge, mod/flywheel, mod/ponder, mod/create, mod/create_dragons_plus, mod/create_central_kitchen, mod/interiors, mod/sable, mod/sablecompanion, mod/delightlib, mod/create_submarine,create_abyss,create_high_seas, mod/smart_bounds, mod/architectury, mod/creategoggles, mod/conditional_mixin, mod/fabric_rendering_data_attachment_v1, mod/moogs_structures, mod/create_enchantment_industry, mod/sliceanddice, mod/createaddition, mod/esl
+[08Dec2026 00:24:02.656] [NeoForge Version Check/INFO] [net.neoforged.fml.VersionChecker/]: [copycats] Starting version check at https://raw.githubusercontent.com/copycats-plus/copycats/multiloader/update.json
+[08Dec2026 00:24:02.734] [NeoForge Version Check/INFO] [net.neoforged.fml.VersionChecker/]: [copycats] Found status: AHEAD Current: 3.0.11+mc.1.21.1-neoforge Target: null
+[08Dec2026 00:24:02.734] [NeoForge Version Check/INFO] [net.neoforged.fml.VersionChecker/]: [create] Starting version check at https://api.modrinth.com/updates/create/forge_updates.json?neoforge=only
+[08Dec2026 00:24:02.881] [Worker-Main-14/INFO] [net.minecraft.client.gui.font.providers.UnihexProvider/]: Found unifont_all_no_pua-15.1.05.hex, loading
+[08Dec2026 00:24:02.912] [NeoForge Version Check/INFO] [net.neoforged.fml.VersionChecker/]: [create] Found status: OUTDATED Current: 6.0.10 Target: 6.0.10+mc1.21.1
+[08Dec2026 00:24:02.913] [NeoForge Version Check/INFO] [net.neoforged.fml.VersionChecker/]: [sliceanddice] Starting version check at https://api.modrinth.com/updates/slice-and-dice/forge_updates.json?neoforge=only
+[08Dec2026 00:24:03.059] [NeoForge Version Check/INFO] [net.neoforged.fml.VersionChecker/]: [sliceanddice] Found status: UP_TO_DATE Current: 4.3.4 Target: null
+[08Dec2026 00:24:03.474] [Worker-Main-10/INFO] [net.minecraft.client.gui.font.providers.UnihexProvider/]: Found unifont_jp_patch-15.1.05.hex, loading
+[08Dec2026 00:24:03.624] [Worker-Main-8/WARN] [net.minecraft.client.renderer.texture.SpriteLoader/]: Texture create_submarine:block/rockcutting_base with size 51x84 limits mip level from 4 to 0
+[08Dec2026 00:24:03.705] [Worker-Main-7/ERROR] [net.minecraft.client.resources.model.ModelManager/]: Failed to load model tfmg:models/block/large_transformer/meow.json
+com.google.gson.JsonParseException: Invalid rotation -180.0 found, only -45/-22.5/0/22.5/45 allowed
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.renderer.block.model.BlockElement$Deserializer.getAngle(BlockElement.java:115) ~[client-1.21.1-20240808.144430-srg.jar%23222!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.renderer.block.model.BlockElement$Deserializer.getRotation(BlockElement.java:104) ~[client-1.21.1-20240808.144430-srg.jar%23222!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.renderer.block.model.BlockElement$Deserializer.deserialize(BlockElement.java:84) ~[client-1.21.1-20240808.144430-srg.jar%23222!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.renderer.block.model.BlockElement$Deserializer.deserialize(BlockElement.java:76) ~[client-1.21.1-20240808.144430-srg.jar%23222!/:?]
+	at MC-BOOTSTRAP/com.google.gson@2.10.1/com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.1.jar%23176!/:?]
+	at MC-BOOTSTRAP/com.google.gson@2.10.1/com.google.gson.Gson.fromJson(Gson.java:1227) ~[gson-2.10.1.jar%23176!/:?]
+	at MC-BOOTSTRAP/com.google.gson@2.10.1/com.google.gson.Gson.fromJson(Gson.java:1329) ~[gson-2.10.1.jar%23176!/:?]
+	at MC-BOOTSTRAP/com.google.gson@2.10.1/com.google.gson.Gson.fromJson(Gson.java:1300) ~[gson-2.10.1.jar%23176!/:?]
+	at MC-BOOTSTRAP/com.google.gson@2.10.1/com.google.gson.internal.bind.TreeTypeAdapter$GsonContextImpl.deserialize(TreeTypeAdapter.java:179) ~[gson-2.10.1.jar%23176!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.renderer.block.model.BlockModel$Deserializer.getElements(BlockModel.java:409) ~[client-1.21.1-20240808.144430-srg.jar%23222!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.renderer.block.model.BlockModel$Deserializer.deserialize(BlockModel.java:338) ~[client-1.21.1-20240808.144430-srg.jar%23222!/:?]
+	at TRANSFORMER/neoforge@21.1.268/net.neoforged.neoforge.client.model.ExtendedBlockModelDeserializer.deserialize(ExtendedBlockModelDeserializer.java:51) ~[neoforge-21.1.268-universal.jar%23223!/:?]
+	at TRANSFORMER/neoforge@21.1.268/net.neoforged.neoforge.client.model.ExtendedBlockModelDeserializer.deserialize(ExtendedBlockModelDeserializer.java:37) ~[neoforge-21.1.268-universal.jar%23223!/:?]
+	at MC-BOOTSTRAP/com.google.gson@2.10.1/com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.1.jar%23176!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.util.GsonHelper.fromNullableJson(GsonHelper.java:525) ~[client-1.21.1-20240808.144430-srg.jar%23222!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.util.GsonHelper.fromJson(GsonHelper.java:532) ~[client-1.21.1-20240808.144430-srg.jar%23222!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.util.GsonHelper.fromJson(GsonHelper.java:582) ~[client-1.21.1-20240808.144430-srg.jar%23222!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.renderer.block.model.BlockModel.fromStream(BlockModel.java:83) ~[client-1.21.1-20240808.144430-srg.jar%23222!/:?]
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.resources.model.ModelManager.lambda$loadBlockModels$8(ModelManager.java:144) ~[client-1.21.1-20240808.144430-srg.jar%23222!/:?]
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(Unknown Source) [?:?]
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.exec(Unknown Source) [?:?]
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(Unknown Source) [?:?]
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(Unknown Source) [?:?]
+	at java.base/java.util.concurrent.ForkJoinPool.scan(Unknown Source) [?:?]
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(Unknown Source) [?:?]
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(Unknown Source) [?:?]
+[08Dec2026 00:24:06.134] [Worker-Main-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'minecraft:block_block' referenced from: tfmg:block/electric_diode/block: java.io.FileNotFoundException: minecraft:models/block_block.json
+[08Dec2026 00:24:11.184] [Worker-Main-7/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model tfmg:block/fuse_block/fuse#standalone:
+    minecraft:textures/atlas/blocks.png:tfmg:block/fuse_block
+[08Dec2026 00:24:11.184] [Worker-Main-7/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model tfmg:constantan_truss#axis=y,waterlogged=false:
+    minecraft:textures/atlas/blocks.png:tfmg:block/constantan_truss_truss
+[08Dec2026 00:24:11.184] [Worker-Main-7/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model tfmg:constantan_truss#axis=z,waterlogged=true:
+    minecraft:textures/atlas/blocks.png:tfmg:block/constantan_truss_truss
+[08Dec2026 00:24:11.184] [Worker-Main-7/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model tfmg:constantan_truss#axis=x,waterlogged=true:
+    minecraft:textures/atlas/blocks.png:tfmg:block/constantan_truss_truss
+[08Dec2026 00:24:11.184] [Worker-Main-7/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model tfmg:constantan_truss#inventory:
+    minecraft:textures/atlas/blocks.png:tfmg:block/constantan_truss_truss
+[08Dec2026 00:24:11.599] [Render thread/INFO] [Veil/]: Loaded 0 shader redirects, 0 replacements
+[08Dec2026 00:24:11.862] [Render thread/INFO] [Veil/]: Loaded 30 shaders from: pinwheel/shaders/program
+[08Dec2026 00:24:11.887] [Worker-Main-14/INFO] [com.mrh0.createaddition.CreateAddition/]: Create Crafts & Additions Initialized!
+[08Dec2026 00:24:12.138] [Worker-Main-4/INFO] [PonderIndex/]: Registering Ponder Scenes took 248.2 ms
+[08Dec2026 00:24:12.160] [Worker-Main-4/INFO] [PonderIndex/]: Registering Ponder Tags took 21.74 ms
+[08Dec2026 00:24:12.404] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: minecraft:item.goat_horn.play
+[08Dec2026 00:24:12.405] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: minecraft:entity.goat.screaming.horn_break
+[08Dec2026 00:24:12.492] [Render thread/INFO] [com.mojang.blaze3d.audio.Library/]: OpenAL initialized on device OpenAL Soft on Speakers (Yeti Classic)
+[08Dec2026 00:24:12.492] [Render thread/INFO] [net.minecraft.client.sounds.SoundEngine/SOUNDS]: Sound engine started
+[08Dec2026 00:24:12.642] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 4096x2048x4 minecraft:textures/atlas/blocks.png-atlas
+[08Dec2026 00:24:12.726] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x4 minecraft:textures/atlas/signs.png-atlas
+[08Dec2026 00:24:12.729] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x512x4 minecraft:textures/atlas/shield_patterns.png-atlas
+[08Dec2026 00:24:12.731] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x512x4 minecraft:textures/atlas/banner_patterns.png-atlas
+[08Dec2026 00:24:12.734] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 2048x1024x4 minecraft:textures/atlas/armor_trims.png-atlas
+[08Dec2026 00:24:12.752] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 128x64x4 minecraft:textures/atlas/decorated_pot.png-atlas
+[08Dec2026 00:24:12.753] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x256x4 minecraft:textures/atlas/chest.png-atlas
+[08Dec2026 00:24:12.754] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x4 minecraft:textures/atlas/shulker_boxes.png-atlas
+[08Dec2026 00:24:12.754] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x4 minecraft:textures/atlas/beds.png-atlas
+[08Dec2026 00:24:12.985] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x512x0 minecraft:textures/atlas/particles.png-atlas
+[08Dec2026 00:24:12.989] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x0 minecraft:textures/atlas/paintings.png-atlas
+[08Dec2026 00:24:12.990] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x128x0 minecraft:textures/atlas/mob_effects.png-atlas
+[08Dec2026 00:24:12.991] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 64x64x0 minecraft:textures/atlas/map_decorations.png-atlas
+[08Dec2026 00:24:12.993] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 1024x1024x0 minecraft:textures/atlas/gui.png-atlas
+[08Dec2026 00:24:13.052] [Render thread/WARN] [net.minecraft.client.renderer.ShaderInstance/]: Shader rendertype_entity_translucent_emissive could not find sampler named Sampler2 in the specified shader program.
+[08Dec2026 00:24:13.202] [Render thread/INFO] [net.neoforged.neoforge.client.entity.animation.json.AnimationLoader/]: Loaded 0 entity animations
+[08Dec2026 00:24:13.202] [Render thread/INFO] [Veil/]: Loaded 3 framebuffers
+[08Dec2026 00:24:13.266] [Render thread/INFO] [Veil/]: Loaded 6 post pipelines
+[08Dec2026 00:24:13.298] [Render thread/INFO] [Veil/]: Loaded 4 render types
+[08Dec2026 00:24:13.299] [Render thread/INFO] [Veil/]: Enabled bloom pipeline
+[08Dec2026 00:24:13.301] [Render thread/INFO] [Veil/]: Loaded 0 quasar particles
+[08Dec2026 00:24:13.303] [Render thread/INFO] [Veil/]: Loaded 0 templates
+[08Dec2026 00:24:13.303] [Render thread/INFO] [Veil/]: Loaded 0 modules
+[08Dec2026 00:24:13.398] [Render thread/INFO] [flywheel/backend/shaders/]: Loaded 82 shader sources in 59,484 ms
+[08Dec2026 00:24:14.011] [Render thread/INFO] [Veil/]: Compiled 58 vanilla shaders in 833.8 ms
+[08Dec2026 00:24:14.029] [Render thread/INFO] [com.simibubi.create.Create/]: Loaded 58 train hat configurations.
+[08Dec2026 00:24:14.066] [Render thread/WARN] [flywheel/]: Flywheel backend fell back from 'irisflw:iris_instancing' to 'flywheel:indirect'
+[08Dec2026 00:24:14.242] [Render thread/INFO] [Iris/]: Creating pipeline for dimension minecraft:overworld
+[08Dec2026 00:24:15.237] [Render thread/INFO] [Veil/]: Finished uploading vanilla shaders
+[08Dec2026 00:24:19.586] [Render thread/INFO] [com.simibubi.create.Create/]: Created 157 recipes which will be injected into the game
+[08Dec2026 00:24:19.592] [Render thread/INFO] [com.simibubi.create.Create/]: Created 0 tags which will be injected into the game
+[08Dec2026 00:24:19.605] [Render thread/INFO] [plus.dragons.createdragonsplus.data.runtime.RuntimePackResources/]: Starting provider [plus.dragons.createdragonsplus.data.internal.CDPRuntimeRecipeProvider@7d364fb5] for runtime resource [create_dragons_plus:runtime]
+[08Dec2026 00:24:19.641] [Render thread/INFO] [plus.dragons.createdragonsplus.data.runtime.RuntimePackResources/]: plus.dragons.createdragonsplus.data.internal.CDPRuntimeRecipeProvider@7d364fb5 finished after 36 ms
+[08Dec2026 00:24:19.650] [Render thread/INFO] [plus.dragons.createdragonsplus.data.runtime.RuntimePackResources/]: Starting provider [plus.dragons.createcentralkitchen.data.CCKBlockTags@3f7ff364] for runtime resource [create_central_kitchen:runtime]
+[08Dec2026 00:24:19.663] [Render thread/INFO] [plus.dragons.createdragonsplus.data.runtime.RuntimePackResources/]: plus.dragons.createcentralkitchen.data.CCKBlockTags@3f7ff364 finished after 12 ms
+[08Dec2026 00:24:19.663] [Render thread/INFO] [plus.dragons.createdragonsplus.data.runtime.RuntimePackResources/]: Starting provider [plus.dragons.createcentralkitchen.data.CCKItemTags@19097fa5] for runtime resource [create_central_kitchen:runtime]
+[08Dec2026 00:24:19.664] [Render thread/INFO] [plus.dragons.createdragonsplus.data.runtime.RuntimePackResources/]: plus.dragons.createcentralkitchen.data.CCKItemTags@19097fa5 finished after 0 ms
+[08Dec2026 00:24:19.783] [Render thread/INFO] [net.minecraft.server.MinecraftServer/]: Found new data pack tectonic, loading it automatically
+[08Dec2026 00:24:19.783] [Render thread/INFO] [net.minecraft.server.MinecraftServer/]: Found new data pack create:dynamic_data, loading it automatically
+[08Dec2026 00:24:19.783] [Render thread/INFO] [net.minecraft.server.MinecraftServer/]: Found new data pack create_dragons_plus:runtime, loading it automatically
+[08Dec2026 00:24:19.783] [Render thread/INFO] [net.minecraft.server.MinecraftServer/]: Found new data pack create_central_kitchen:runtime, loading it automatically
+[08Dec2026 00:24:21.439] [Worker-Main-11/ERROR] [net.minecraft.world.level.storage.loot.LootDataType/]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_enchantment_industry:blocks/ender_woven_bag - Unknown registry key in ResourceKey[minecraft:root / minecraft:data_component_type]: create_enchantment_industry:stored_entities; Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_enchantment_industry:ender_woven_bag
+[08Dec2026 00:24:21.481] [Worker-Main-11/ERROR] [net.minecraft.world.level.storage.loot.LootDataType/]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_enchantment_industry:blocks/affix_augmentor - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_enchantment_industry:affix_augmentor
+[08Dec2026 00:24:21.506] [Worker-Main-11/ERROR] [net.minecraft.world.level.storage.loot.LootDataType/]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_enchantment_industry:blocks/brass_bookshelf - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_enchantment_industry:brass_bookshelf
+[08Dec2026 00:24:21.554] [Worker-Main-11/ERROR] [net.minecraft.world.level.storage.loot.LootDataType/]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_enchantment_industry:blocks/gem_cutter - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_enchantment_industry:gem_cutter
+[08Dec2026 00:24:21.618] [Worker-Main-11/ERROR] [net.minecraft.world.level.storage.loot.LootDataType/]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_enchantment_industry:blocks/infuser - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_enchantment_industry:infuser
+[08Dec2026 00:24:21.657] [Worker-Main-11/ERROR] [net.minecraft.world.level.storage.loot.LootDataType/]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_enchantment_industry:blocks/creative_bookshelf - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_enchantment_industry:creative_bookshelf
+[08Dec2026 00:24:21.717] [Worker-Main-11/ERROR] [net.minecraft.world.level.storage.loot.LootDataType/]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:createdieselgenerators:blocks/andesite_girder_strut - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: createdieselgenerators:andesite_girder_strut
+[08Dec2026 00:24:23.001] [Render thread/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Loaded 4672 recipes
+[08Dec2026 00:24:23.412] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Loaded 3752 advancements
+[08Dec2026 00:24:23.445] [Render thread/INFO] [com.drmangotea.tfmg.TFMG/]: Added 8 Engine Fuel Types
+[08Dec2026 00:24:27.111] [Render thread/INFO] [Slice & Dice/]: Injecting recipes
+[08Dec2026 00:24:38.565] [Render thread/INFO] [com.simibubi.create.Create/]: Created 157 recipes which will be injected into the game
+[08Dec2026 00:24:38.566] [Render thread/INFO] [com.simibubi.create.Create/]: Created 0 tags which will be injected into the game
+[08Dec2026 00:24:38.568] [Render thread/INFO] [plus.dragons.createdragonsplus.data.runtime.RuntimePackResources/]: Starting provider [plus.dragons.createdragonsplus.data.internal.CDPRuntimeRecipeProvider@24389d91] for runtime resource [create_dragons_plus:runtime]
+[08Dec2026 00:24:38.576] [Render thread/INFO] [plus.dragons.createdragonsplus.data.runtime.RuntimePackResources/]: plus.dragons.createdragonsplus.data.internal.CDPRuntimeRecipeProvider@24389d91 finished after 8 ms
+[08Dec2026 00:24:38.578] [Render thread/INFO] [plus.dragons.createdragonsplus.data.runtime.RuntimePackResources/]: Starting provider [plus.dragons.createcentralkitchen.data.CCKBlockTags@559ce43f] for runtime resource [create_central_kitchen:runtime]
+[08Dec2026 00:24:38.579] [Render thread/INFO] [plus.dragons.createdragonsplus.data.runtime.RuntimePackResources/]: plus.dragons.createcentralkitchen.data.CCKBlockTags@559ce43f finished after 0 ms
+[08Dec2026 00:24:38.579] [Render thread/INFO] [plus.dragons.createdragonsplus.data.runtime.RuntimePackResources/]: Starting provider [plus.dragons.createcentralkitchen.data.CCKItemTags@49de2e63] for runtime resource [create_central_kitchen:runtime]
+[08Dec2026 00:24:38.579] [Render thread/INFO] [plus.dragons.createdragonsplus.data.runtime.RuntimePackResources/]: plus.dragons.createcentralkitchen.data.CCKItemTags@49de2e63 finished after 0 ms
+[08Dec2026 00:24:38.788] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Starting integrated minecraft server version 1.21.1
+[08Dec2026 00:24:38.789] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Generating keypair
+[08Dec2026 00:24:39.201] [Server thread/INFO] [dev.ryanhcode.sable.Sable/]: Creating physics pipeline for ResourceKey[minecraft:dimension / minecraft:overworld] using RapierPhysicsPipelineProvider
+[08Dec2026 00:24:39.220] [Server thread/INFO] [dev.ryanhcode.sable.Sable/]: Using game directory relative Sable Rapier native directory C:\Users\mauno\AppData\Roaming\ModrinthApp\profiles\AAAAAAAAAAAAAA EVERYTHING IS ON FIRE\.sable\natives
+[08Dec2026 00:24:39.438] [Server thread/ERROR] [dev.ryanhcode.sable.Sable/]: Failed to apply tag physics properties. Unknown block: copycats:copycat_catwalk
+[08Dec2026 00:24:50.448] [Server thread/INFO] [dev.ryanhcode.sable.Sable/]: Creating physics pipeline for ResourceKey[minecraft:dimension / minecraft:the_end] using RapierPhysicsPipelineProvider
+[08Dec2026 00:24:50.457] [Server thread/ERROR] [dev.ryanhcode.sable.Sable/]: Failed to apply tag physics properties. Unknown block: copycats:copycat_catwalk
+[08Dec2026 00:24:50.535] [Server thread/INFO] [dev.ryanhcode.sable.Sable/]: Creating physics pipeline for ResourceKey[minecraft:dimension / minecraft:the_nether] using RapierPhysicsPipelineProvider
+[08Dec2026 00:24:50.540] [Server thread/ERROR] [dev.ryanhcode.sable.Sable/]: Failed to apply tag physics properties. Unknown block: copycats:copycat_catwalk
+[08Dec2026 00:24:50.570] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Preparing start region for dimension minecraft:overworld
+[08Dec2026 00:24:50.626] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 2%
+[08Dec2026 00:24:51.410] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 2%
+[08Dec2026 00:24:51.603] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 2%
+[08Dec2026 00:24:52.776] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 2%
+[08Dec2026 00:24:52.776] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 2%
+[08Dec2026 00:24:53.192] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 2%
+[08Dec2026 00:24:53.629] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 2%
+[08Dec2026 00:24:54.104] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 2%
+[08Dec2026 00:24:54.599] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 2%
+[08Dec2026 00:24:55.146] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 18%
+[08Dec2026 00:24:55.597] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 18%
+[08Dec2026 00:24:56.098] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 18%
+[08Dec2026 00:24:56.621] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 18%
+[08Dec2026 00:24:57.093] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 20%
+[08Dec2026 00:24:57.618] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 51%
+[08Dec2026 00:24:58.106] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 51%
+[08Dec2026 00:24:58.604] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 51%
+[08Dec2026 00:24:59.096] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 51%
+[08Dec2026 00:24:59.344] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Time elapsed: 8756 ms
+[08Dec2026 00:24:59.350] [Server thread/INFO] [net.neoforged.neoforge.server.permission.PermissionAPI/]: Successfully initialized permission handler neoforge:default_handler
+[08Dec2026 00:24:59.489] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Changing view distance to 12, from 10
+[08Dec2026 00:24:59.489] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Changing simulation distance to 12, from 0
+[08Dec2026 00:24:59.966] [Render thread/INFO] [dev.ryanhcode.sable.Sable/]: Adding local UDP server channel future
+[08Dec2026 00:24:59.992] [Render thread/WARN] [io.netty.bootstrap.Bootstrap/]: Unknown channel option 'SO_BROADCAST' for channel '[id: 0x6dec070a]'
+[08Dec2026 00:25:00.034] [Netty Server IO #1/INFO] [dev.ryanhcode.sable.Sable/]: Server UDP channel active
+[08Dec2026 00:25:00.140] [Render thread/INFO] [dev.ryanhcode.sable.Sable/]: Starting local client UDP channel future
+[08Dec2026 00:25:00.151] [Netty Local Client IO #1/INFO] [dev.ryanhcode.sable.Sable/]: Client UDP channel active
+[08Dec2026 00:25:00.908] [Render thread/INFO] [com.simibubi.create.Create/]: Created 157 recipes which will be injected into the game
+[08Dec2026 00:25:00.912] [Render thread/INFO] [com.simibubi.create.Create/]: Created 0 tags which will be injected into the game
+[08Dec2026 00:25:00.913] [Render thread/INFO] [plus.dragons.createdragonsplus.data.runtime.RuntimePackResources/]: Starting provider [plus.dragons.createdragonsplus.data.internal.CDPRuntimeRecipeProvider@27cb89ff] for runtime resource [create_dragons_plus:runtime]
+[08Dec2026 00:25:00.921] [Render thread/INFO] [plus.dragons.createdragonsplus.data.runtime.RuntimePackResources/]: plus.dragons.createdragonsplus.data.internal.CDPRuntimeRecipeProvider@27cb89ff finished after 7 ms
+[08Dec2026 00:25:00.922] [Render thread/INFO] [plus.dragons.createdragonsplus.data.runtime.RuntimePackResources/]: Starting provider [plus.dragons.createcentralkitchen.data.CCKBlockTags@1968cf69] for runtime resource [create_central_kitchen:runtime]
+[08Dec2026 00:25:00.923] [Render thread/INFO] [plus.dragons.createdragonsplus.data.runtime.RuntimePackResources/]: plus.dragons.createcentralkitchen.data.CCKBlockTags@1968cf69 finished after 1 ms
+[08Dec2026 00:25:00.923] [Render thread/INFO] [plus.dragons.createdragonsplus.data.runtime.RuntimePackResources/]: Starting provider [plus.dragons.createcentralkitchen.data.CCKItemTags@5447c0d0] for runtime resource [create_central_kitchen:runtime]
+[08Dec2026 00:25:00.924] [Render thread/INFO] [plus.dragons.createdragonsplus.data.runtime.RuntimePackResources/]: plus.dragons.createcentralkitchen.data.CCKItemTags@5447c0d0 finished after 0 ms
+[08Dec2026 00:25:01.613] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: Kristorirapu[local:E:3916b728] logged in with entity id 17 at (271.5, 66.0, 100.5)
+[08Dec2026 00:25:01.627] [Server thread/INFO] [dev.ryanhcode.sable.Sable/]: Beginning attempted authentication with player Kristorirapu
+[08Dec2026 00:25:01.826] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Kristorirapu joined the game
+[08Dec2026 00:25:01.829] [Render thread/INFO] [Iris/]: Reloading pipeline on dimension change: minecraft:overworld => minecraft:overworld
+[08Dec2026 00:25:01.831] [Render thread/INFO] [Iris/]: Destroying pipeline minecraft:overworld
+[08Dec2026 00:25:01.848] [Render thread/INFO] [Iris/]: Creating pipeline for dimension minecraft:overworld
+[08Dec2026 00:25:01.930] [Render thread/WARN] [flywheel/]: Flywheel backend fell back from 'irisflw:iris_instancing' to 'flywheel:indirect'
+[08Dec2026 00:25:02.464] [Render thread/INFO] [ChunkBuilder/]: Started 10 worker threads
+[08Dec2026 00:25:02.764] [Render thread/INFO] [flywheel/]: Started 10 worker threads
+[08Dec2026 00:25:03.036] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Loaded 2 advancements
+[08Dec2026 00:25:03.124] [Render thread/ERROR] [dev.ryanhcode.sable.Sable/]: Failed to apply tag physics properties. Unknown block: copycats:copycat_catwalk
+[08Dec2026 00:25:04.334] [Render thread/INFO] [Veil/]: Multi-Bind supported, using core
+[08Dec2026 00:26:04.011] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 44201ms or 884 ticks behind
+[08Dec2026 00:26:04.023] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Could not find a biome of type "terralith:haze_mountain" within reasonable distance
+[08Dec2026 00:26:05.263] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Kristorirapu> a
+[08Dec2026 00:26:05.274] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [CHAT] <Kristorirapu> a
+[08Dec2026 00:26:09.441] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Kristorirapu: Set own game mode to Spectator Mode]
+[08Dec2026 00:26:09.451] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Set own game mode to Spectator Mode
+[08Dec2026 00:26:21.189] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2179ms or 43 ticks behind
+[08Dec2026 00:26:31.478] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Kristorirapu: Set own game mode to Creative Mode]
+[08Dec2026 00:26:31.482] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Set own game mode to Creative Mode
+[08Dec2026 00:27:01.763] [Server thread/INFO] [net.minecraft.server.commands.LocateCommand/]: Locating element minecraft:deep_cold_ocean took 2133 ms
+[08Dec2026 00:27:01.764] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2104ms or 42 ticks behind
+[08Dec2026 00:27:01.769] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] The nearest minecraft:deep_cold_ocean is at [-286, 106, 1769] (1696 blocks away)
+[08Dec2026 00:27:07.920] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Kristorirapu: Teleported Kristorirapu to -285.500000, 106.000000, 1769.500000]
+[08Dec2026 00:27:07.934] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Teleported Kristorirapu to -285.500000, 106.000000, 1769.500000
+[08Dec2026 00:27:21.560] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Kristorirapu: Set own game mode to Spectator Mode]
+[08Dec2026 00:27:21.562] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Set own game mode to Spectator Mode
+[08Dec2026 00:27:23.017] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/SOUNDS]: Unable to play empty soundEvent: minecraft:entity.salmon.ambient
+[08Dec2026 00:27:26.074] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/SOUNDS]: Unable to play empty soundEvent: minecraft:entity.cod.ambient
+[08Dec2026 00:28:00.463] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Kristorirapu: Set own game mode to Creative Mode]
+[08Dec2026 00:28:00.472] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Set own game mode to Creative Mode
+[08Dec2026 00:28:22.306] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Loaded 11 advancements
+[08Dec2026 00:28:24.082] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Kristorirapu: Set own game mode to Spectator Mode]
+[08Dec2026 00:28:24.084] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Set own game mode to Spectator Mode
+[08Dec2026 00:28:42.772] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2161ms or 43 ticks behind
+[08Dec2026 00:28:47.561] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Kristorirapu: Set own game mode to Creative Mode]
+[08Dec2026 00:28:47.564] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Set own game mode to Creative Mode
+[08Dec2026 00:28:47.761] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Saving and pausing game...
+[08Dec2026 00:28:47.790] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
+[08Dec2026 00:28:47.791] [Server thread/INFO] [dev.ryanhcode.sable.Sable/]: Saving sub-levels for level 'ServerLevel[New World]'/minecraft:overworld
+[08Dec2026 00:28:47.989] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
+[08Dec2026 00:28:47.990] [Server thread/INFO] [dev.ryanhcode.sable.Sable/]: Saving sub-levels for level 'ServerLevel[New World]'/minecraft:the_end
+[08Dec2026 00:28:47.991] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
+[08Dec2026 00:28:47.991] [Server thread/INFO] [dev.ryanhcode.sable.Sable/]: Saving sub-levels for level 'ServerLevel[New World]'/minecraft:the_nether
+[08Dec2026 00:28:48.669] [Netty Local Client IO #1/INFO] [dev.ryanhcode.sable.Sable/]: Client UDP channel inactive
+[08Dec2026 00:28:48.669] [Netty Local Client IO #1/INFO] [dev.ryanhcode.sable.Sable/]: Closed UDP channel!
+[08Dec2026 00:28:48.899] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Kristorirapu lost connection: Disconnected
+[08Dec2026 00:28:48.899] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Kristorirapu left the game
+[08Dec2026 00:28:48.929] [Server thread/INFO] [net.minecraft.server.network.ServerCommonPacketListenerImpl/]: Stopping singleplayer server as player logged out
+[08Dec2026 00:28:48.967] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Stopping server
+[08Dec2026 00:28:48.970] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving players
+[08Dec2026 00:28:48.970] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving worlds
+[08Dec2026 00:28:49.841] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
+[08Dec2026 00:28:49.841] [Server thread/INFO] [dev.ryanhcode.sable.Sable/]: Saving sub-levels for level 'ServerLevel[New World]'/minecraft:overworld
+[08Dec2026 00:28:51.544] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
+[08Dec2026 00:28:51.546] [Server thread/INFO] [dev.ryanhcode.sable.Sable/]: Saving sub-levels for level 'ServerLevel[New World]'/minecraft:the_end
+[08Dec2026 00:28:51.570] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
+[08Dec2026 00:28:51.570] [Server thread/INFO] [dev.ryanhcode.sable.Sable/]: Saving sub-levels for level 'ServerLevel[New World]'/minecraft:the_nether
+[08Dec2026 00:28:51.608] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (New World (3)): All chunks are saved
+[08Dec2026 00:28:51.608] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[08Dec2026 00:28:51.608] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[08Dec2026 00:28:51.608] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage: All dimensions are saved
+[08Dec2026 00:28:51.778] [Render thread/INFO] [ChunkBuilder/]: Stopping worker threads
+[08Dec2026 00:28:54.623] [Render thread/INFO] [com.simibubi.create.Create/]: Created 157 recipes which will be injected into the game
+[08Dec2026 00:28:54.626] [Render thread/INFO] [com.simibubi.create.Create/]: Created 0 tags which will be injected into the game
+[08Dec2026 00:28:54.628] [Render thread/INFO] [plus.dragons.createdragonsplus.data.runtime.RuntimePackResources/]: Starting provider [plus.dragons.createdragonsplus.data.internal.CDPRuntimeRecipeProvider@77fa6a] for runtime resource [create_dragons_plus:runtime]
+[08Dec2026 00:28:54.635] [Render thread/INFO] [plus.dragons.createdragonsplus.data.runtime.RuntimePackResources/]: plus.dragons.createdragonsplus.data.internal.CDPRuntimeRecipeProvider@77fa6a finished after 6 ms
+[08Dec2026 00:28:54.636] [Render thread/INFO] [plus.dragons.createdragonsplus.data.runtime.RuntimePackResources/]: Starting provider [plus.dragons.createcentralkitchen.data.CCKBlockTags@7269ffda] for runtime resource [create_central_kitchen:runtime]
+[08Dec2026 00:28:54.637] [Render thread/INFO] [plus.dragons.createdragonsplus.data.runtime.RuntimePackResources/]: plus.dragons.createcentralkitchen.data.CCKBlockTags@7269ffda finished after 0 ms
+[08Dec2026 00:28:54.637] [Render thread/INFO] [plus.dragons.createdragonsplus.data.runtime.RuntimePackResources/]: Starting provider [plus.dragons.createcentralkitchen.data.CCKItemTags@7a454789] for runtime resource [create_central_kitchen:runtime]
+[08Dec2026 00:28:54.638] [Render thread/INFO] [plus.dragons.createdragonsplus.data.runtime.RuntimePackResources/]: plus.dragons.createcentralkitchen.data.CCKItemTags@7a454789 finished after 0 ms
+[08Dec2026 00:28:54.672] [Render thread/INFO] [net.minecraft.server.MinecraftServer/]: Found new data pack tectonic, loading it automatically
+[08Dec2026 00:28:54.673] [Render thread/INFO] [net.minecraft.server.MinecraftServer/]: Found new data pack create:dynamic_data, loading it automatically
+[08Dec2026 00:28:54.673] [Render thread/INFO] [net.minecraft.server.MinecraftServer/]: Found new data pack create_dragons_plus:runtime, loading it automatically
+[08Dec2026 00:28:54.673] [Render thread/INFO] [net.minecraft.server.MinecraftServer/]: Found new data pack create_central_kitchen:runtime, loading it automatically
+[08Dec2026 00:28:55.938] [Worker-Main-12/ERROR] [net.minecraft.world.level.storage.loot.LootDataType/]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_enchantment_industry:blocks/ender_woven_bag - Unknown registry key in ResourceKey[minecraft:root / minecraft:data_component_type]: create_enchantment_industry:stored_entities; Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_enchantment_industry:ender_woven_bag
+[08Dec2026 00:28:55.942] [Worker-Main-12/ERROR] [net.minecraft.world.level.storage.loot.LootDataType/]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_enchantment_industry:blocks/affix_augmentor - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_enchantment_industry:affix_augmentor
+[08Dec2026 00:28:55.950] [Worker-Main-12/ERROR] [net.minecraft.world.level.storage.loot.LootDataType/]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_enchantment_industry:blocks/brass_bookshelf - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_enchantment_industry:brass_bookshelf
+[08Dec2026 00:28:55.964] [Worker-Main-12/ERROR] [net.minecraft.world.level.storage.loot.LootDataType/]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_enchantment_industry:blocks/gem_cutter - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_enchantment_industry:gem_cutter
+[08Dec2026 00:28:55.996] [Worker-Main-12/ERROR] [net.minecraft.world.level.storage.loot.LootDataType/]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_enchantment_industry:blocks/infuser - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_enchantment_industry:infuser
+[08Dec2026 00:28:56.017] [Worker-Main-12/ERROR] [net.minecraft.world.level.storage.loot.LootDataType/]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_enchantment_industry:blocks/creative_bookshelf - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_enchantment_industry:creative_bookshelf
+[08Dec2026 00:28:56.060] [Worker-Main-12/ERROR] [net.minecraft.world.level.storage.loot.LootDataType/]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:createdieselgenerators:blocks/andesite_girder_strut - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: createdieselgenerators:andesite_girder_strut
+[08Dec2026 00:28:56.681] [Render thread/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Loaded 4672 recipes
+[08Dec2026 00:28:56.908] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Loaded 3752 advancements
+[08Dec2026 00:28:56.922] [Render thread/INFO] [com.drmangotea.tfmg.TFMG/]: Added 8 Engine Fuel Types
+[08Dec2026 00:29:00.352] [Render thread/INFO] [Slice & Dice/]: Injecting recipes
+[08Dec2026 00:30:01.603] [Render thread/INFO] [com.simibubi.create.Create/]: Created 157 recipes which will be injected into the game
+[08Dec2026 00:30:01.606] [Render thread/INFO] [com.simibubi.create.Create/]: Created 0 tags which will be injected into the game
+[08Dec2026 00:30:01.606] [Render thread/INFO] [plus.dragons.createdragonsplus.data.runtime.RuntimePackResources/]: Starting provider [plus.dragons.createdragonsplus.data.internal.CDPRuntimeRecipeProvider@721d590a] for runtime resource [create_dragons_plus:runtime]
+[08Dec2026 00:30:01.614] [Render thread/INFO] [plus.dragons.createdragonsplus.data.runtime.RuntimePackResources/]: plus.dragons.createdragonsplus.data.internal.CDPRuntimeRecipeProvider@721d590a finished after 8 ms
+[08Dec2026 00:30:01.616] [Render thread/INFO] [plus.dragons.createdragonsplus.data.runtime.RuntimePackResources/]: Starting provider [plus.dragons.createcentralkitchen.data.CCKBlockTags@f906107] for runtime resource [create_central_kitchen:runtime]
+[08Dec2026 00:30:01.617] [Render thread/INFO] [plus.dragons.createdragonsplus.data.runtime.RuntimePackResources/]: plus.dragons.createcentralkitchen.data.CCKBlockTags@f906107 finished after 0 ms
+[08Dec2026 00:30:01.617] [Render thread/INFO] [plus.dragons.createdragonsplus.data.runtime.RuntimePackResources/]: Starting provider [plus.dragons.createcentralkitchen.data.CCKItemTags@dfd6388] for runtime resource [create_central_kitchen:runtime]
+[08Dec2026 00:30:01.617] [Render thread/INFO] [plus.dragons.createdragonsplus.data.runtime.RuntimePackResources/]: plus.dragons.createcentralkitchen.data.CCKItemTags@dfd6388 finished after 0 ms
+[08Dec2026 00:30:01.631] [Render thread/INFO] [net.minecraft.server.MinecraftServer/]: Found new data pack tectonic, loading it automatically
+[08Dec2026 00:30:01.632] [Render thread/INFO] [net.minecraft.server.MinecraftServer/]: Found new data pack create:dynamic_data, loading it automatically
+[08Dec2026 00:30:01.632] [Render thread/INFO] [net.minecraft.server.MinecraftServer/]: Found new data pack create_dragons_plus:runtime, loading it automatically
+[08Dec2026 00:30:01.632] [Render thread/INFO] [net.minecraft.server.MinecraftServer/]: Found new data pack create_central_kitchen:runtime, loading it automatically
+[08Dec2026 00:30:02.396] [Worker-Main-12/ERROR] [net.minecraft.world.level.storage.loot.LootDataType/]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_enchantment_industry:blocks/ender_woven_bag - Unknown registry key in ResourceKey[minecraft:root / minecraft:data_component_type]: create_enchantment_industry:stored_entities; Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_enchantment_industry:ender_woven_bag
+[08Dec2026 00:30:02.400] [Worker-Main-12/ERROR] [net.minecraft.world.level.storage.loot.LootDataType/]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_enchantment_industry:blocks/affix_augmentor - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_enchantment_industry:affix_augmentor
+[08Dec2026 00:30:02.405] [Worker-Main-12/ERROR] [net.minecraft.world.level.storage.loot.LootDataType/]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_enchantment_industry:blocks/brass_bookshelf - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_enchantment_industry:brass_bookshelf
+[08Dec2026 00:30:02.420] [Worker-Main-12/ERROR] [net.minecraft.world.level.storage.loot.LootDataType/]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_enchantment_industry:blocks/gem_cutter - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_enchantment_industry:gem_cutter
+[08Dec2026 00:30:02.441] [Worker-Main-12/ERROR] [net.minecraft.world.level.storage.loot.LootDataType/]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_enchantment_industry:blocks/infuser - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_enchantment_industry:infuser
+[08Dec2026 00:30:02.459] [Worker-Main-12/ERROR] [net.minecraft.world.level.storage.loot.LootDataType/]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_enchantment_industry:blocks/creative_bookshelf - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_enchantment_industry:creative_bookshelf
+[08Dec2026 00:30:02.480] [Worker-Main-12/ERROR] [net.minecraft.world.level.storage.loot.LootDataType/]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:createdieselgenerators:blocks/andesite_girder_strut - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: createdieselgenerators:andesite_girder_strut
+[08Dec2026 00:30:03.100] [Render thread/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Loaded 4672 recipes
+[08Dec2026 00:30:03.351] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Loaded 3752 advancements
+[08Dec2026 00:30:03.362] [Render thread/INFO] [com.drmangotea.tfmg.TFMG/]: Added 8 Engine Fuel Types
+[08Dec2026 00:30:06.745] [Render thread/INFO] [Slice & Dice/]: Injecting recipes
+[08Dec2026 00:30:15.224] [Render thread/INFO] [com.simibubi.create.Create/]: Created 157 recipes which will be injected into the game
+[08Dec2026 00:30:15.226] [Render thread/INFO] [com.simibubi.create.Create/]: Created 0 tags which will be injected into the game
+[08Dec2026 00:30:15.226] [Render thread/INFO] [plus.dragons.createdragonsplus.data.runtime.RuntimePackResources/]: Starting provider [plus.dragons.createdragonsplus.data.internal.CDPRuntimeRecipeProvider@bcfa013] for runtime resource [create_dragons_plus:runtime]
+[08Dec2026 00:30:15.230] [Render thread/INFO] [plus.dragons.createdragonsplus.data.runtime.RuntimePackResources/]: plus.dragons.createdragonsplus.data.internal.CDPRuntimeRecipeProvider@bcfa013 finished after 3 ms
+[08Dec2026 00:30:15.231] [Render thread/INFO] [plus.dragons.createdragonsplus.data.runtime.RuntimePackResources/]: Starting provider [plus.dragons.createcentralkitchen.data.CCKBlockTags@5a62f089] for runtime resource [create_central_kitchen:runtime]
+[08Dec2026 00:30:15.232] [Render thread/INFO] [plus.dragons.createdragonsplus.data.runtime.RuntimePackResources/]: plus.dragons.createcentralkitchen.data.CCKBlockTags@5a62f089 finished after 0 ms
+[08Dec2026 00:30:15.232] [Render thread/INFO] [plus.dragons.createdragonsplus.data.runtime.RuntimePackResources/]: Starting provider [plus.dragons.createcentralkitchen.data.CCKItemTags@765de2b2] for runtime resource [create_central_kitchen:runtime]
+[08Dec2026 00:30:15.232] [Render thread/INFO] [plus.dragons.createdragonsplus.data.runtime.RuntimePackResources/]: plus.dragons.createcentralkitchen.data.CCKItemTags@765de2b2 finished after 0 ms
+[08Dec2026 00:30:15.292] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Starting integrated minecraft server version 1.21.1
+[08Dec2026 00:30:15.292] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Generating keypair
+[08Dec2026 00:30:15.467] [Server thread/INFO] [dev.ryanhcode.sable.Sable/]: Creating physics pipeline for ResourceKey[minecraft:dimension / minecraft:overworld] using RapierPhysicsPipelineProvider
+[08Dec2026 00:30:15.500] [Server thread/ERROR] [dev.ryanhcode.sable.Sable/]: Failed to apply tag physics properties. Unknown block: copycats:copycat_catwalk
+[08Dec2026 00:30:32.379] [Server thread/INFO] [dev.ryanhcode.sable.Sable/]: Creating physics pipeline for ResourceKey[minecraft:dimension / minecraft:the_end] using RapierPhysicsPipelineProvider
+[08Dec2026 00:30:32.386] [Server thread/ERROR] [dev.ryanhcode.sable.Sable/]: Failed to apply tag physics properties. Unknown block: copycats:copycat_catwalk
+[08Dec2026 00:30:32.408] [Server thread/INFO] [dev.ryanhcode.sable.Sable/]: Creating physics pipeline for ResourceKey[minecraft:dimension / minecraft:the_nether] using RapierPhysicsPipelineProvider
+[08Dec2026 00:30:32.413] [Server thread/ERROR] [dev.ryanhcode.sable.Sable/]: Failed to apply tag physics properties. Unknown block: copycats:copycat_catwalk
+[08Dec2026 00:30:32.434] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Preparing start region for dimension minecraft:overworld
+[08Dec2026 00:30:32.473] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 2%
+[08Dec2026 00:30:33.650] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 2%
+[08Dec2026 00:30:33.671] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 2%
+[08Dec2026 00:30:34.460] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 2%
+[08Dec2026 00:30:34.822] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 2%
+[08Dec2026 00:30:35.163] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 2%
+[08Dec2026 00:30:35.466] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 2%
+[08Dec2026 00:30:36.018] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 2%
+[08Dec2026 00:30:36.459] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 2%
+[08Dec2026 00:30:37.111] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 2%
+[08Dec2026 00:30:37.726] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 2%
+[08Dec2026 00:30:37.988] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 2%
+[08Dec2026 00:30:38.508] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 2%
+[08Dec2026 00:30:39.101] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 2%
+[08Dec2026 00:30:39.714] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 2%
+[08Dec2026 00:30:40.033] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 2%
+[08Dec2026 00:30:40.476] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 2%
+[08Dec2026 00:30:41.218] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 2%
+[08Dec2026 00:30:41.536] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 2%
+[08Dec2026 00:30:42.130] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 2%
+[08Dec2026 00:30:42.558] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 2%
+[08Dec2026 00:30:43.096] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 2%
+[08Dec2026 00:30:43.562] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 2%
+[08Dec2026 00:30:44.534] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 18%
+[08Dec2026 00:30:44.534] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 18%
+[08Dec2026 00:30:45.510] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 18%
+[08Dec2026 00:30:45.510] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 18%
+[08Dec2026 00:30:46.491] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 18%
+[08Dec2026 00:30:46.491] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 18%
+[08Dec2026 00:30:47.046] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 18%
+[08Dec2026 00:30:47.773] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 18%
+[08Dec2026 00:30:48.099] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 18%
+[08Dec2026 00:30:48.573] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 18%
+[08Dec2026 00:30:49.128] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 18%
+[08Dec2026 00:30:49.540] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 18%
+[08Dec2026 00:30:50.155] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 18%
+[08Dec2026 00:30:50.473] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 18%
+[08Dec2026 00:30:51.045] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 18%
+[08Dec2026 00:30:51.503] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 18%
+[08Dec2026 00:30:52.048] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 18%
+[08Dec2026 00:30:52.473] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 18%
+[08Dec2026 00:30:53.081] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 18%
+[08Dec2026 00:30:53.677] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 18%
+[08Dec2026 00:30:53.992] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 18%
+[08Dec2026 00:30:54.700] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 18%
+[08Dec2026 00:30:55.028] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 18%
+[08Dec2026 00:30:55.550] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 18%
+[08Dec2026 00:30:56.229] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 18%
+[08Dec2026 00:30:56.523] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 18%
+[08Dec2026 00:30:57.136] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 18%
+[08Dec2026 00:30:57.546] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 18%
+[08Dec2026 00:30:58.181] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 18%
+[08Dec2026 00:30:58.494] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 18%
+[08Dec2026 00:30:59.238] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 18%
+[08Dec2026 00:30:59.680] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 18%
+[08Dec2026 00:31:00.089] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 18%
+[08Dec2026 00:31:14.279] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 18%
+[08Dec2026 00:31:14.279] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 18%
+[08Dec2026 00:31:14.279] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 18%
+[08Dec2026 00:31:14.279] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 18%
+[08Dec2026 00:31:14.279] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 18%
+[08Dec2026 00:31:14.279] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 18%
+[08Dec2026 00:31:14.279] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 18%
+[08Dec2026 00:31:14.280] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 18%
+[08Dec2026 00:31:14.280] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 18%
+[08Dec2026 00:31:14.280] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 18%
+[08Dec2026 00:31:14.280] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 18%
+[08Dec2026 00:31:14.280] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 18%
+[08Dec2026 00:31:14.280] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 18%
+[08Dec2026 00:31:14.280] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 18%
+[08Dec2026 00:31:14.280] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 18%
+[08Dec2026 00:31:14.280] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 18%
+[08Dec2026 00:31:14.280] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 18%
+[08Dec2026 00:31:14.281] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 18%
+[08Dec2026 00:31:14.281] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 20%
+[08Dec2026 00:31:14.281] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 20%
+[08Dec2026 00:31:14.281] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 22%
+[08Dec2026 00:31:14.281] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 22%
+[08Dec2026 00:31:14.281] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 24%
+[08Dec2026 00:31:14.281] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 24%
+[08Dec2026 00:31:14.281] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 26%
+[08Dec2026 00:31:14.281] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 26%
+[08Dec2026 00:31:14.281] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 28%
+[08Dec2026 00:31:14.281] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 28%
+[08Dec2026 00:31:14.858] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 51%
+[08Dec2026 00:31:15.912] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 51%
+[08Dec2026 00:31:15.986] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 51%
+[08Dec2026 00:31:15.986] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 51%
+[08Dec2026 00:31:16.459] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 51%
+[08Dec2026 00:31:16.959] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 51%
+[08Dec2026 00:31:17.453] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 51%
+[08Dec2026 00:31:18.048] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 51%
+[08Dec2026 00:31:18.755] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 51%
+[08Dec2026 00:31:19.092] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 51%
+[08Dec2026 00:31:19.453] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 51%
+[08Dec2026 00:31:20.222] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 51%
+[08Dec2026 00:31:20.558] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 51%
+[08Dec2026 00:31:21.138] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 51%
+[08Dec2026 00:31:21.470] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 51%
+[08Dec2026 00:31:22.106] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 51%
+[08Dec2026 00:31:22.589] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 51%
+[08Dec2026 00:31:23.188] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 51%
+[08Dec2026 00:31:23.484] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 51%
+[08Dec2026 00:31:24.083] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 51%
+[08Dec2026 00:31:24.573] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 51%
+[08Dec2026 00:31:25.128] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 51%
+[08Dec2026 00:31:25.577] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 51%
+[08Dec2026 00:31:26.024] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 51%
+[08Dec2026 00:31:26.453] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 51%
+[08Dec2026 00:31:27.053] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 51%
+[08Dec2026 00:31:27.669] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 51%
+[08Dec2026 00:31:28.076] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 51%
+[08Dec2026 00:31:28.710] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 51%
+[08Dec2026 00:31:29.251] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 51%
+[08Dec2026 00:31:29.696] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 51%
+[08Dec2026 00:31:30.175] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 51%
+[08Dec2026 00:31:30.603] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 51%
+[08Dec2026 00:31:31.088] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 51%
+[08Dec2026 00:31:31.556] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 51%
+[08Dec2026 00:31:31.998] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 51%
+[08Dec2026 00:31:32.559] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 51%
+[08Dec2026 00:31:33.021] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 51%
+[08Dec2026 00:31:33.542] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 51%
+[08Dec2026 00:31:34.006] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 51%
+[08Dec2026 00:31:34.588] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 51%
+[08Dec2026 00:31:35.196] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 51%
+[08Dec2026 00:31:35.273] [Server thread/INFO] [net.neoforged.neoforge.server.permission.PermissionAPI/]: Successfully initialized permission handler neoforge:default_handler
+[08Dec2026 00:31:35.275] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Time elapsed: 62823 ms
+[08Dec2026 00:31:35.284] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Changing view distance to 12, from 10
+[08Dec2026 00:31:35.285] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Changing simulation distance to 12, from 0
+[08Dec2026 00:31:35.333] [Render thread/INFO] [dev.ryanhcode.sable.Sable/]: Adding local UDP server channel future
+[08Dec2026 00:31:35.333] [Render thread/WARN] [io.netty.bootstrap.Bootstrap/]: Unknown channel option 'SO_BROADCAST' for channel '[id: 0x5390ff66]'
+[08Dec2026 00:31:35.335] [Netty Server IO #5/INFO] [dev.ryanhcode.sable.Sable/]: Server UDP channel active
+[08Dec2026 00:31:35.340] [Render thread/INFO] [dev.ryanhcode.sable.Sable/]: Starting local client UDP channel future
+[08Dec2026 00:31:35.343] [Netty Local Client IO #3/INFO] [dev.ryanhcode.sable.Sable/]: Client UDP channel active
+[08Dec2026 00:31:35.524] [Render thread/INFO] [com.simibubi.create.Create/]: Created 157 recipes which will be injected into the game
+[08Dec2026 00:31:35.526] [Render thread/INFO] [com.simibubi.create.Create/]: Created 0 tags which will be injected into the game
+[08Dec2026 00:31:35.526] [Render thread/INFO] [plus.dragons.createdragonsplus.data.runtime.RuntimePackResources/]: Starting provider [plus.dragons.createdragonsplus.data.internal.CDPRuntimeRecipeProvider@4f665aa6] for runtime resource [create_dragons_plus:runtime]
+[08Dec2026 00:31:35.531] [Render thread/INFO] [plus.dragons.createdragonsplus.data.runtime.RuntimePackResources/]: plus.dragons.createdragonsplus.data.internal.CDPRuntimeRecipeProvider@4f665aa6 finished after 4 ms
+[08Dec2026 00:31:35.532] [Render thread/INFO] [plus.dragons.createdragonsplus.data.runtime.RuntimePackResources/]: Starting provider [plus.dragons.createcentralkitchen.data.CCKBlockTags@2895dfe5] for runtime resource [create_central_kitchen:runtime]
+[08Dec2026 00:31:35.533] [Render thread/INFO] [plus.dragons.createdragonsplus.data.runtime.RuntimePackResources/]: plus.dragons.createcentralkitchen.data.CCKBlockTags@2895dfe5 finished after 0 ms
+[08Dec2026 00:31:35.533] [Render thread/INFO] [plus.dragons.createdragonsplus.data.runtime.RuntimePackResources/]: Starting provider [plus.dragons.createcentralkitchen.data.CCKItemTags@3ad86dc0] for runtime resource [create_central_kitchen:runtime]
+[08Dec2026 00:31:35.533] [Render thread/INFO] [plus.dragons.createdragonsplus.data.runtime.RuntimePackResources/]: plus.dragons.createcentralkitchen.data.CCKItemTags@3ad86dc0 finished after 0 ms
+[08Dec2026 00:31:35.826] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: Kristorirapu[local:E:3776d0d0] logged in with entity id 4273 at (4.5, 75.0, -9.5)
+[08Dec2026 00:31:35.828] [Server thread/INFO] [dev.ryanhcode.sable.Sable/]: Beginning attempted authentication with player Kristorirapu
+[08Dec2026 00:31:35.848] [Render thread/INFO] [Iris/]: Reloading pipeline on dimension change: minecraft:overworld => minecraft:overworld
+[08Dec2026 00:31:35.848] [Render thread/INFO] [Iris/]: Destroying pipeline minecraft:overworld
+[08Dec2026 00:31:35.849] [Render thread/INFO] [Iris/]: Creating pipeline for dimension minecraft:overworld
+[08Dec2026 00:31:35.864] [Render thread/WARN] [flywheel/]: Flywheel backend fell back from 'irisflw:iris_instancing' to 'flywheel:indirect'
+[08Dec2026 00:31:35.883] [Render thread/INFO] [ChunkBuilder/]: Started 10 worker threads
+[08Dec2026 00:31:35.898] [Render thread/ERROR] [dev.ryanhcode.sable.Sable/]: Failed to apply tag physics properties. Unknown block: copycats:copycat_catwalk
+[08Dec2026 00:31:35.921] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Kristorirapu joined the game
+[08Dec2026 00:31:36.239] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Loaded 2 advancements
+[08Dec2026 00:31:36.506] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Hello, thank you for downloading Terralith!\n\n- Warning: you CANNOT cleanly uninstall Terralith - things will break!\n- Terralith Discord (Stardust Labs)\n- Disable this message using the config menu\n 
+[08Dec2026 00:32:11.879] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Kristorirapu: Set own game mode to Survival Mode]
+[08Dec2026 00:32:11.888] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Set own game mode to Survival Mode
+[08Dec2026 00:32:12.886] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Kristorirapu: Set own game mode to Creative Mode]
+[08Dec2026 00:32:12.892] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Set own game mode to Creative Mode
+[08Dec2026 00:32:13.677] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Kristorirapu: Set own game mode to Spectator Mode]
+[08Dec2026 00:32:13.681] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Set own game mode to Spectator Mode
+[08Dec2026 00:32:21.534] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Kristorirapu: Set own game mode to Creative Mode]
+[08Dec2026 00:32:21.536] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Set own game mode to Creative Mode
+[08Dec2026 00:32:24.977] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Kristorirapu> a
+[08Dec2026 00:32:24.979] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [CHAT] <Kristorirapu> a
+[08Dec2026 00:32:28.084] [Render thread/INFO] [Iris/]: Destroying pipeline minecraft:overworld
+[08Dec2026 00:32:28.085] [Render thread/INFO] [Iris/]: Shaders are disabled because no valid shaderpack is selected
+[08Dec2026 00:32:28.085] [Render thread/INFO] [Iris/]: Creating pipeline for dimension minecraft:overworld
+[08Dec2026 00:32:28.085] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Shaders Reloaded!
+[08Dec2026 00:32:29.498] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Debug]: Chunk borders: shown
+[08Dec2026 00:32:30.098] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Debug]: Chunk borders: hidden
+[08Dec2026 00:32:30.612] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Debug]: Chunk borders: shown
+[08Dec2026 00:32:30.874] [Render thread/INFO] [ChunkBuilder/]: Stopping worker threads
+[08Dec2026 00:32:30.884] [Render thread/INFO] [ChunkBuilder/]: Started 10 worker threads
+[08Dec2026 00:32:30.889] [Render thread/WARN] [flywheel/]: Flywheel backend fell back from 'irisflw:iris_instancing' to 'flywheel:indirect'
+[08Dec2026 00:32:30.890] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Debug]: Reloading all chunks
+[08Dec2026 00:32:32.378] [Render thread/INFO] [ChunkBuilder/]: Stopping worker threads
+[08Dec2026 00:32:32.385] [Render thread/INFO] [ChunkBuilder/]: Started 10 worker threads
+[08Dec2026 00:32:32.389] [Render thread/WARN] [flywheel/]: Flywheel backend fell back from 'irisflw:iris_instancing' to 'flywheel:indirect'
+[08Dec2026 00:32:32.390] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Debug]: Reloading all chunks
+[08Dec2026 00:32:32.632] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 7458ms or 149 ticks behind
+[08Dec2026 00:32:36.294] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Kristorirapu: Set own game mode to Spectator Mode]
+[08Dec2026 00:32:36.299] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Set own game mode to Spectator Mode
+[08Dec2026 00:32:41.198] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Debug]: Chunk borders: hidden
+[08Dec2026 00:33:14.058] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 10934ms or 218 ticks behind
+[08Dec2026 00:34:04.370] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 26296ms or 525 ticks behind
+[08Dec2026 00:34:22.323] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 3000ms or 60 ticks behind
+[08Dec2026 00:34:25.581] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Kristorirapu was killed
+[08Dec2026 00:34:25.586] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Kristorirapu: Killed Kristorirapu]
+[08Dec2026 00:34:25.591] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Kristorirapu was killed
+[08Dec2026 00:34:25.593] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Killed Kristorirapu
+[08Dec2026 00:35:20.431] [Server thread/INFO] [net.minecraft.server.commands.LocateCommand/]: Locating element terralith:rocky_mountains took 38604 ms
+[08Dec2026 00:35:20.432] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 38608ms or 772 ticks behind
+[08Dec2026 00:35:20.438] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] The nearest terralith:rocky_mountains is at [786, 175, -1510] (1731 blocks away)
+[08Dec2026 00:35:20.479] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Kristorirapu: Set own game mode to Creative Mode]
+[08Dec2026 00:35:20.480] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Set own game mode to Creative Mode
+[08Dec2026 00:35:20.482] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Kristorirapu> a
+[08Dec2026 00:35:20.490] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [CHAT] <Kristorirapu> a
+[08Dec2026 00:35:23.576] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Kristorirapu: Set own game mode to Spectator Mode]
+[08Dec2026 00:35:23.581] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Set own game mode to Spectator Mode
+[08Dec2026 00:35:49.771] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Kristorirapu: Teleported Kristorirapu to 786.500000, 175.000000, -1509.500000]
+[08Dec2026 00:35:49.779] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Teleported Kristorirapu to 786.500000, 175.000000, -1509.500000
+[08Dec2026 00:35:49.782] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Kristorirapu> a
+[08Dec2026 00:35:49.836] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [CHAT] <Kristorirapu> a
+[08Dec2026 00:35:49.977] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 14552ms or 291 ticks behind
+[08Dec2026 00:36:36.664] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Kristorirapu: Set own game mode to Creative Mode]
+[08Dec2026 00:36:36.670] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Set own game mode to Creative Mode
+[08Dec2026 00:36:53.876] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Saving and pausing game...
+[08Dec2026 00:36:53.892] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
+[08Dec2026 00:36:53.893] [Server thread/INFO] [dev.ryanhcode.sable.Sable/]: Saving sub-levels for level 'ServerLevel[New World]'/minecraft:overworld
+[08Dec2026 00:36:53.928] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
+[08Dec2026 00:36:53.928] [Server thread/INFO] [dev.ryanhcode.sable.Sable/]: Saving sub-levels for level 'ServerLevel[New World]'/minecraft:the_end
+[08Dec2026 00:36:53.928] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
+[08Dec2026 00:36:53.929] [Server thread/INFO] [dev.ryanhcode.sable.Sable/]: Saving sub-levels for level 'ServerLevel[New World]'/minecraft:the_nether
+[08Dec2026 00:36:54.351] [Netty Local Client IO #3/INFO] [dev.ryanhcode.sable.Sable/]: Client UDP channel inactive
+[08Dec2026 00:36:54.352] [Netty Local Client IO #3/INFO] [dev.ryanhcode.sable.Sable/]: Closed UDP channel!
+[08Dec2026 00:36:54.429] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Kristorirapu lost connection: Disconnected
+[08Dec2026 00:36:54.430] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Kristorirapu left the game
+[08Dec2026 00:36:54.451] [Server thread/INFO] [net.minecraft.server.network.ServerCommonPacketListenerImpl/]: Stopping singleplayer server as player logged out
+[08Dec2026 00:36:54.476] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Stopping server
+[08Dec2026 00:36:54.476] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving players
+[08Dec2026 00:36:54.477] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving worlds
+[08Dec2026 00:36:58.564] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
+[08Dec2026 00:36:58.564] [Server thread/INFO] [dev.ryanhcode.sable.Sable/]: Saving sub-levels for level 'ServerLevel[New World]'/minecraft:overworld
+[08Dec2026 00:37:01.525] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
+[08Dec2026 00:37:01.525] [Server thread/INFO] [dev.ryanhcode.sable.Sable/]: Saving sub-levels for level 'ServerLevel[New World]'/minecraft:the_end
+[08Dec2026 00:37:01.552] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
+[08Dec2026 00:37:01.552] [Server thread/INFO] [dev.ryanhcode.sable.Sable/]: Saving sub-levels for level 'ServerLevel[New World]'/minecraft:the_nether
+[08Dec2026 00:37:01.591] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (New World (4)): All chunks are saved
+[08Dec2026 00:37:01.592] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[08Dec2026 00:37:01.592] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[08Dec2026 00:37:01.592] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage: All dimensions are saved
+[08Dec2026 00:37:01.705] [Render thread/INFO] [ChunkBuilder/]: Stopping worker threads
+[08Dec2026 00:43:33.796] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Stopping!

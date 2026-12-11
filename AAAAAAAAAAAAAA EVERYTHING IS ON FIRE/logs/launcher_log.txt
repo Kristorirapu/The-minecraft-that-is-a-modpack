@@ -1,0 +1,371 @@
+# Minecraft launcher log started at 2026-12-08 00:23:18
+# Instance: AAAAAAAAAAAAAA EVERYTHING IS ON FIRE 
+
+
+[00:23:22] [main] [cpw.mods.modlauncher.Launcher/INFO]: ModLauncher running: args [--username, Kristorirapu, --version, 1.21.1, --gameDir, C:\Users\mauno\AppData\Roaming\ModrinthApp\profiles\AAAAAAAAAAAAAA EVERYTHING IS ON FIRE, --assetsDir, C:\Users\mauno\AppData\Roaming\ModrinthApp\meta\assets, --assetIndex, 17, --uuid, 91844094e6624213803cf792d8927ddf, --accessToken, ❄❄❄❄❄❄❄❄, --clientId, c4502edb-87c6-40cb-b595-64a280cf8906, --xuid, 0, --userType, msa, --versionType, release, --width, 854, --height, 480, --fml.neoForgeVersion, 21.1.268, --fml.fmlVersion, 4.0.45, --fml.mcVersion, 1.21.1, --fml.neoFormVersion, 20240808.144430, --launchTarget, forgeclient]
+[00:23:22] [main] [cpw.mods.modlauncher.Launcher/INFO]: JVM identified as Azul Systems, Inc. OpenJDK 64-Bit Server VM 21.0.10+7-LTS
+[00:23:22] [main] [cpw.mods.modlauncher.Launcher/INFO]: ModLauncher 11.0.5+main.901c6ea8 starting: java version 21.0.10 by Azul Systems, Inc.; OS Windows 11 arch amd64 version 10.0
+[00:23:22] [main] [Sodium-GraphicsAdapterProbe/INFO]: Searching for graphics cards...
+[00:23:23] [main] [Sodium-GraphicsAdapterProbe/INFO]: Found graphics adapter: AdapterInfo{vendor=NVIDIA, description='NVIDIA GeForce RTX 3060 Ti', adapterType=0x0000231B, openglIcdFilePath='C:\WINDOWS\System32\DriverStore\FileRepository\nvlei.inf_amd64_1b92ea71d80ebf6e\nvoglv64.dll', openglIcdVersion=32.0.16.2140}
+[00:23:23] [main] [Sodium-Workarounds/WARN]: Sodium has applied one or more workarounds to prevent crashes or other issues on your system: [NVIDIA_THREADED_OPTIMIZATIONS_BROKEN]
+[00:23:23] [main] [Sodium-Workarounds/WARN]: This is not necessarily an issue, but it may result in certain features or optimizations being disabled. You can sometimes fix these issues by upgrading your graphics driver.
+[00:23:23] [main] [Sodium-NvidiaWorkarounds/INFO]: Modifying process environment to apply workarounds for the NVIDIA graphics driver...
+[00:23:23] [main] [net.neoforged.fml.loading.ImmediateWindowHandler/INFO]: Loading ImmediateWindowProvider fmlearlywindow
+[00:23:23] [main] [EARLYDISPLAY/INFO]: Trying GL version 4.6
+[00:23:23] [main] [EARLYDISPLAY/INFO]: Requested GL version 4.6 got version 4.6
+[00:23:23] [main] [mixin/INFO]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=union:/C:/Users/mauno/AppData/Roaming/ModrinthApp/meta/libraries/net/fabricmc/sponge-mixin/0.16.4+mixin.0.8.7/sponge-mixin-0.16.4+mixin.0.8.7.jar%23166!/ Service=ModLauncher Env=CLIENT
+[00:23:23] [pool-2-thread-1] [EARLYDISPLAY/INFO]: GL info: NVIDIA GeForce RTX 3060 Ti/PCIe/SSE2 GL version 4.6.0 NVIDIA 621.40, NVIDIA Corporation
+[00:23:24] [main] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/INFO]: Found mod file "client-1.21.1-20240808.144430-srg.jar" [locator: production client provider +net.neoforged:neoforge:21.1.268:client]
+[00:23:24] [main] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/INFO]: Found mod file "neoforge-21.1.268-universal.jar" [locator: PathBasedLocator[name=neoforge, paths=[C:\Users\mauno\AppData\Roaming\ModrinthApp\meta\libraries\net\neoforged\neoforge\21.1.268\neoforge-21.1.268-universal.jar]], reader: mod manifest]
+[00:23:24] [main] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/INFO]: Found mod file "net.caffeinemc.sodium-neoforge-0.8.13+mc1.21.1-mod.jar" [locator: net.caffeinemc.mods.sodium.service.SodiumServiceModLocator@1e34c607, reader: mod manifest]
+[00:23:24] [main] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/INFO]: Found mod file "fabric-rendering-data-attachment-v1-0.3.48+73761d2e19.jar" [locator: net.caffeinemc.mods.sodium.service.SodiumServiceModLocator@1e34c607, reader: mod manifest]
+[00:23:24] [main] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/INFO]: Found mod file "fabric-renderer-api-v1-3.4.1+9125b6dc19.jar" [locator: net.caffeinemc.mods.sodium.service.SodiumServiceModLocator@1e34c607, reader: mod manifest]
+[00:23:24] [main] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/INFO]: Found mod file "fabric-block-view-api-v2-1.0.10+9afaaf8c19.jar" [locator: net.caffeinemc.mods.sodium.service.SodiumServiceModLocator@1e34c607, reader: mod manifest]
+[00:23:24] [main] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/INFO]: Found mod file "fabric-api-base-0.4.42+d1308ded19.jar" [locator: net.caffeinemc.mods.sodium.service.SodiumServiceModLocator@1e34c607, reader: mod manifest]
+[00:23:24] [main] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/INFO]: Found mod file "architectury-13.0.12-neoforge.jar" [locator: {mods folder locator at C:\Users\mauno\AppData\Roaming\ModrinthApp\profiles\AAAAAAAAAAAAAA EVERYTHING IS ON FIRE\mods}, reader: mod manifest]
+[00:23:24] [main] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/INFO]: Found mod file "chefsdelight-1.0.6.jar" [locator: {mods folder locator at C:\Users\mauno\AppData\Roaming\ModrinthApp\profiles\AAAAAAAAAAAAAA EVERYTHING IS ON FIRE\mods}, reader: mod manifest]
+[00:23:24] [main] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/INFO]: Found mod file "copycats-3.0.11+mc.1.21.1-neoforge.jar" [locator: {mods folder locator at C:\Users\mauno\AppData\Roaming\ModrinthApp\profiles\AAAAAAAAAAAAAA EVERYTHING IS ON FIRE\mods}, reader: mod manifest]
+[00:23:24] [main] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/INFO]: Found mod file "create-1.21.1-6.0.10.jar" [locator: {mods folder locator at C:\Users\mauno\AppData\Roaming\ModrinthApp\profiles\AAAAAAAAAAAAAA EVERYTHING IS ON FIRE\mods}, reader: mod manifest]
+[00:23:24] [main] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/INFO]: Found mod file "create-aeronautics-bundled-1.21.1-1.3.3.jar" [locator: {mods folder locator at C:\Users\mauno\AppData\Roaming\ModrinthApp\profiles\AAAAAAAAAAAAAA EVERYTHING IS ON FIRE\mods}, reader: mod manifest]
+[00:23:24] [main] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/INFO]: Found mod file "create-central-kitchen-2.6.2b.jar" [locator: {mods folder locator at C:\Users\mauno\AppData\Roaming\ModrinthApp\profiles\AAAAAAAAAAAAAA EVERYTHING IS ON FIRE\mods}, reader: mod manifest]
+[00:23:24] [main] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/INFO]: Found mod file "create-enchantment-industry-2.4.2.jar" [locator: {mods folder locator at C:\Users\mauno\AppData\Roaming\ModrinthApp\profiles\AAAAAAAAAAAAAA EVERYTHING IS ON FIRE\mods}, reader: mod manifest]
+[00:23:24] [main] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/INFO]: Found mod file "create-new-age-1.2.0+neoforge-mc1.21.1.jar" [locator: {mods folder locator at C:\Users\mauno\AppData\Roaming\ModrinthApp\profiles\AAAAAAAAAAAAAA EVERYTHING IS ON FIRE\mods}, reader: mod manifest]
+[00:23:24] [main] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/INFO]: Found mod file "create_submarine-3.3.0.jar" [locator: {mods folder locator at C:\Users\mauno\AppData\Roaming\ModrinthApp\profiles\AAAAAAAAAAAAAA EVERYTHING IS ON FIRE\mods}, reader: mod manifest]
+[00:23:24] [main] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/INFO]: Found mod file "createaddition-1.7.2.jar" [locator: {mods folder locator at C:\Users\mauno\AppData\Roaming\ModrinthApp\profiles\AAAAAAAAAAAAAA EVERYTHING IS ON FIRE\mods}, reader: mod manifest]
+[00:23:24] [main] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/INFO]: Found mod file "createbetterfps-1.21.1-1.1.5.jar" [locator: {mods folder locator at C:\Users\mauno\AppData\Roaming\ModrinthApp\profiles\AAAAAAAAAAAAAA EVERYTHING IS ON FIRE\mods}, reader: mod manifest]
+[00:23:24] [main] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/INFO]: Found mod file "createdieselgenerators-1.21.1-1.3.16.jar" [locator: {mods folder locator at C:\Users\mauno\AppData\Roaming\ModrinthApp\profiles\AAAAAAAAAAAAAA EVERYTHING IS ON FIRE\mods}, reader: mod manifest]
+[00:23:24] [main] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/INFO]: Found mod file "CreateDragonsPlus-1.11.9.jar" [locator: {mods folder locator at C:\Users\mauno\AppData\Roaming\ModrinthApp\profiles\AAAAAAAAAAAAAA EVERYTHING IS ON FIRE\mods}, reader: mod manifest]
+[00:23:24] [main] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/INFO]: Found mod file "creategoggles-1.21.1-6.1.1-[NEOFORGE].jar" [locator: {mods folder locator at C:\Users\mauno\AppData\Roaming\ModrinthApp\profiles\AAAAAAAAAAAAAA EVERYTHING IS ON FIRE\mods}, reader: mod manifest]
+[00:23:24] [main] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/INFO]: Found mod file "delightlib-26.05.18-1.21-neoforge.jar" [locator: {mods folder locator at C:\Users\mauno\AppData\Roaming\ModrinthApp\profiles\AAAAAAAAAAAAAA EVERYTHING IS ON FIRE\mods}, reader: mod manifest]
+[00:23:24] [main] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/INFO]: Found mod file "FarmersDelight-1.21.1-1.3.4.jar" [locator: {mods folder locator at C:\Users\mauno\AppData\Roaming\ModrinthApp\profiles\AAAAAAAAAAAAAA EVERYTHING IS ON FIRE\mods}, reader: mod manifest]
+[00:23:24] [main] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/INFO]: Found mod file "interiors-1.21.1-neoforge-0.6.1.jar" [locator: {mods folder locator at C:\Users\mauno\AppData\Roaming\ModrinthApp\profiles\AAAAAAAAAAAAAA EVERYTHING IS ON FIRE\mods}, reader: mod manifest]
+[00:23:24] [main] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/INFO]: Found mod file "iris-flywheel-compat-NeoForge-2.4.0.jar" [locator: {mods folder locator at C:\Users\mauno\AppData\Roaming\ModrinthApp\profiles\AAAAAAAAAAAAAA EVERYTHING IS ON FIRE\mods}, reader: mod manifest]
+[00:23:24] [main] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/INFO]: Found mod file "iris-neoforge-1.8.14-beta.1+mc1.21.1.jar" [locator: {mods folder locator at C:\Users\mauno\AppData\Roaming\ModrinthApp\profiles\AAAAAAAAAAAAAA EVERYTHING IS ON FIRE\mods}, reader: mod manifest]
+[00:23:24] [main] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/INFO]: Found library file "kotlinforforge-5.13.0-all.jar" [locator: {mods folder locator at C:\Users\mauno\AppData\Roaming\ModrinthApp\profiles\AAAAAAAAAAAAAA EVERYTHING IS ON FIRE\mods}, reader: mod manifest]
+[00:23:24] [main] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/INFO]: Found mod file "lithostitched-1.8.1-neoforge-21.1.jar" [locator: {mods folder locator at C:\Users\mauno\AppData\Roaming\ModrinthApp\profiles\AAAAAAAAAAAAAA EVERYTHING IS ON FIRE\mods}, reader: mod manifest]
+[00:23:24] [main] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/INFO]: Found mod file "MoogsOceanStructures-universal-1.21-1.2.0.jar" [locator: {mods folder locator at C:\Users\mauno\AppData\Roaming\ModrinthApp\profiles\AAAAAAAAAAAAAA EVERYTHING IS ON FIRE\mods}, reader: mod manifest]
+[00:23:24] [main] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/INFO]: Found mod file "MoogsStructureLib-neoforge-1.21.1-4.1.0.jar" [locator: {mods folder locator at C:\Users\mauno\AppData\Roaming\ModrinthApp\profiles\AAAAAAAAAAAAAA EVERYTHING IS ON FIRE\mods}, reader: mod manifest]
+[00:23:24] [main] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/INFO]: Found mod file "moredelight-26.05.20a-1.21-neoforge.jar" [locator: {mods folder locator at C:\Users\mauno\AppData\Roaming\ModrinthApp\profiles\AAAAAAAAAAAAAA EVERYTHING IS ON FIRE\mods}, reader: mod manifest]
+[00:23:24] [main] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/INFO]: Found mod file "sable-neoforge-1.21.1-2.0.6.jar" [locator: {mods folder locator at C:\Users\mauno\AppData\Roaming\ModrinthApp\profiles\AAAAAAAAAAAAAA EVERYTHING IS ON FIRE\mods}, reader: mod manifest]
+[00:23:24] [main] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/INFO]: Found mod file "sliceanddice-4.3.4-neoforge.jar" [locator: {mods folder locator at C:\Users\mauno\AppData\Roaming\ModrinthApp\profiles\AAAAAAAAAAAAAA EVERYTHING IS ON FIRE\mods}, reader: mod manifest]
+[00:23:24] [main] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/INFO]: Found mod file "smart_bounds-1.1.0.jar" [locator: {mods folder locator at C:\Users\mauno\AppData\Roaming\ModrinthApp\profiles\AAAAAAAAAAAAAA EVERYTHING IS ON FIRE\mods}, reader: mod manifest]
+[00:23:24] [main] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/INFO]: Found mod file "tectonic-3.0.28-neoforge-21.1.jar" [locator: {mods folder locator at C:\Users\mauno\AppData\Roaming\ModrinthApp\profiles\AAAAAAAAAAAAAA EVERYTHING IS ON FIRE\mods}, reader: mod manifest]
+[00:23:24] [main] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/INFO]: Found mod file "Terralith_1.21.1_v2.6.2_Neoforge.jar" [locator: {mods folder locator at C:\Users\mauno\AppData\Roaming\ModrinthApp\profiles\AAAAAAAAAAAAAA EVERYTHING IS ON FIRE\mods}, reader: mod manifest]
+[00:23:24] [main] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/INFO]: Found mod file "tfmg-1.2.0.jar" [locator: {mods folder locator at C:\Users\mauno\AppData\Roaming\ModrinthApp\profiles\AAAAAAAAAAAAAA EVERYTHING IS ON FIRE\mods}, reader: mod manifest]
+[00:23:26] [main] [net.neoforged.jarjar.selection.JarSelector/WARN]: Attempted to select two dependency jars from JarJar which have the same identification: Nested Mod File  in Mod File: C:\Users\mauno\AppData\Roaming\ModrinthApp\profiles\AAAAAAAAAAAAAA EVERYTHING IS ON FIRE\mods\iris-flywheel-compat-NeoForge-2.4.0.jar and Nested Mod File  in Mod File: C:\Users\mauno\AppData\Roaming\ModrinthApp\profiles\AAAAAAAAAAAAAA EVERYTHING IS ON FIRE\mods\create-1.21.1-6.0.10.jar. Using Nested Mod File  in Mod File: C:\Users\mauno\AppData\Roaming\ModrinthApp\profiles\AAAAAAAAAAAAAA EVERYTHING IS ON FIRE\mods\iris-flywheel-compat-NeoForge-2.4.0.jar
+[00:23:26] [main] [net.neoforged.jarjar.selection.JarSelector/WARN]: Attempted to select a dependency jar for JarJar which was passed in as source: fabric_api_base. Using Mod File:
+[00:23:26] [main] [net.neoforged.jarjar.selection.JarSelector/WARN]: Attempted to select a dependency jar for JarJar which was passed in as source: fabric_renderer_api_v1. Using Mod File:
+[00:23:26] [main] [net.neoforged.jarjar.selection.JarSelector/WARN]: Attempted to select a dependency jar for JarJar which was passed in as source: lithostitched. Using Mod File: C:\Users\mauno\AppData\Roaming\ModrinthApp\profiles\AAAAAAAAAAAAAA EVERYTHING IS ON FIRE\mods\lithostitched-1.8.1-neoforge-21.1.jar
+[00:23:26] [main] [net.neoforged.jarjar.selection.JarSelector/WARN]: Attempted to select a dependency jar for JarJar which was passed in as source: fabric_block_view_api_v2. Using Mod File:
+[00:23:26] [main] [net.neoforged.jarjar.selection.JarSelector/WARN]: Attempted to select a dependency jar for JarJar which was passed in as source: fabric_rendering_data_attachment_v1. Using Mod File:
+[00:23:26] [main] [net.neoforged.fml.loading.moddiscovery.locators.JarInJarDependencyLocator/INFO]: Found 32 dependencies adding them to mods collection
+[00:23:26] [main] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/INFO]: Found mod file "atmosphere-1.21.1-neoforge-1.0.18.jar" [parent: sliceanddice-4.3.4-neoforge.jar, locator: jarinjar, reader: mod manifest]
+[00:23:26] [main] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/INFO]: Found gamelibrary file "mixinextras-neoforge-0.5.5.jar" [parent: neoforge-21.1.268-universal.jar, locator: jarinjar, reader: mod manifest]
+[00:23:26] [main] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/INFO]: Found gamelibrary file "dev.ryanhcode.sable.sable-sable_rapier-1.21.1-2.0.6.jar" [parent: sable-neoforge-1.21.1-2.0.6.jar, locator: jarinjar, reader: mod manifest]
+[00:23:26] [main] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/INFO]: Found library file "glsl-processor-0.2.3.jar" [parent: veil-neoforge-1.21.1-4.3.2.jar, locator: jarinjar]
+[00:23:26] [main] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/INFO]: Found mod file "ponder-neoforge-1.0.82+mc1.21.1.jar" [parent: create-1.21.1-6.0.10.jar, locator: jarinjar, reader: mod manifest]
+[00:23:26] [main] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/INFO]: Found library file "net.neoforged.neoforge-coremods-21.1.268.jar" [parent: neoforge-21.1.268-universal.jar, locator: jarinjar, reader: mod manifest]
+[00:23:26] [main] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/INFO]: Found library file "json5-java-3.0.0.jar" [parent: apollib-1.2.0-neoforge-21.1.jar, locator: jarinjar]
+[00:23:26] [main] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/INFO]: Found library file "thedarkcolour.kfflang-5.13.0.jar" [parent: kotlinforforge-5.13.0-all.jar, locator: jarinjar, reader: mod manifest]
+[00:23:26] [main] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/INFO]: Found gamelibrary file "thedarkcolour.kfflib-5.13.0.jar" [parent: kotlinforforge-5.13.0-all.jar, locator: jarinjar, reader: mod manifest]
+[00:23:26] [main] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/INFO]: Found mod file "dev.eriksonn.aeronautics.aeronautics-neoforge-1.21.1-1.3.3.jar" [parent: create-aeronautics-bundled-1.21.1-1.3.3.jar, locator: jarinjar, reader: mod manifest]
+[00:23:26] [main] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/INFO]: Found library file "jcpp-1.4.14.jar" [parent: iris-neoforge-1.8.14-beta.1+mc1.21.1.jar, locator: jarinjar]
+[00:23:26] [main] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/INFO]: Found mod file "apollib-1.2.0-neoforge-21.1.jar" [parent: lithostitched-1.8.1-neoforge-21.1.jar, locator: jarinjar, reader: mod manifest]
+[00:23:26] [main] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/INFO]: Found library file "glsl-transformer-3.0.0-pre3.jar" [parent: iris-neoforge-1.8.14-beta.1+mc1.21.1.jar, locator: jarinjar]
+[00:23:26] [main] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/INFO]: Found mod file "thedarkcolour.kffmod-5.13.0.jar" [parent: kotlinforforge-5.13.0-all.jar, locator: jarinjar, reader: mod manifest]
+[00:23:26] [main] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/INFO]: Found library file "kotlin-reflect-2.4.21.jar" [parent: kotlinforforge-5.13.0-all.jar, locator: jarinjar]
+[00:23:26] [main] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/INFO]: Found library file "kotlin-stdlib-2.4.21.jar" [parent: kotlinforforge-5.13.0-all.jar, locator: jarinjar]
+[00:23:26] [main] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/INFO]: Found mod file "neoforge.jar" [parent: iris-flywheel-compat-NeoForge-2.4.0.jar, locator: jarinjar, reader: mod manifest]
+[00:23:26] [main] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/INFO]: Found mod file "sable-companion-common-1.21.1-1.6.0.jar" [parent: sliceanddice-4.3.4-neoforge.jar, locator: jarinjar, reader: mod manifest]
+[00:23:26] [main] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/INFO]: Found library file "kotlinx-coroutines-core-jvm-1.11.0.jar" [parent: kotlinforforge-5.13.0-all.jar, locator: jarinjar]
+[00:23:26] [main] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/INFO]: Found mod file "veil-neoforge-1.21.1-4.3.2.jar" [parent: sable-neoforge-1.21.1-2.0.6.jar, locator: jarinjar, reader: mod manifest]
+[00:23:26] [main] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/INFO]: Found mod file "dev.simulated_team.simulated.simulated-neoforge-1.21.1-1.3.3.jar" [parent: create-aeronautics-bundled-1.21.1-1.3.3.jar, locator: jarinjar, reader: mod manifest]
+[00:23:26] [main] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/INFO]: Found library file "kotlinx-coroutines-jdk8-1.11.0.jar" [parent: kotlinforforge-5.13.0-all.jar, locator: jarinjar]
+[00:23:26] [main] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/INFO]: Found mod file "conditional-mixin-neoforge-0.6.4.jar" [parent: create-enchantment-industry-2.4.2.jar, locator: jarinjar, reader: mod manifest]
+[00:23:26] [main] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/INFO]: Found library file "kotlin-stdlib-jdk7-2.4.21.jar" [parent: kotlinforforge-5.13.0-all.jar, locator: jarinjar]
+[00:23:26] [main] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/INFO]: Found library file "kotlin-stdlib-jdk8-2.4.21.jar" [parent: kotlinforforge-5.13.0-all.jar, locator: jarinjar]
+[00:23:26] [main] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/INFO]: Found mod file "p19vrgc2-1.2.12-neoforge-mc1.21.1.jar" [parent: create_submarine-3.3.0.jar, locator: jarinjar, reader: mod manifest]
+[00:23:26] [main] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/INFO]: Found library file "molang-compiler-3.1.1.19.jar" [parent: veil-neoforge-1.21.1-4.3.2.jar, locator: jarinjar]
+[00:23:26] [main] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/INFO]: Found library file "kotlinx-serialization-core-jvm-1.13.0.jar" [parent: kotlinforforge-5.13.0-all.jar, locator: jarinjar]
+[00:23:26] [main] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/INFO]: Found gamelibrary file "Registrate-MC1.21-1.3.0+67.jar" [parent: create-1.21.1-6.0.10.jar, locator: jarinjar, reader: mod manifest]
+[00:23:26] [main] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/INFO]: Found library file "kotlinx-serialization-json-jvm-1.13.0.jar" [parent: kotlinforforge-5.13.0-all.jar, locator: jarinjar]
+[00:23:26] [main] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/INFO]: Found mod file "dev.ryanhcode.offroad.offroad-neoforge-1.21.1-1.3.3.jar" [parent: create-aeronautics-bundled-1.21.1-1.3.3.jar, locator: jarinjar, reader: mod manifest]
+[00:23:26] [main] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/INFO]: Found mod file "esl-neoforge-1.21.1-1.0.3+neoforge-mc1.21.1.jar" [parent: create-new-age-1.2.0+neoforge-mc1.21.1.jar, locator: jarinjar, reader: mod manifest]
+[00:23:26] [main] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/INFO]: Mod List:
+		Name Version (Mod Id)
+
+		Apollib 1.2.0 (apollib)
+		Architectury 13.0.12 (architectury)
+		Atmosphere 1.0.18 (atmosphere)
+		Chefs Delight 1.0.6 (chefsdelight)
+		conditional mixin 0.6.4 (conditional_mixin)
+		Create 6.0.10 (create)
+		Create Aeronautics 1.3.3 (aeronautics)
+		Create Aeronautics 1.3.3 (aeronautics_bundled)
+		Create Crafts & Additions 1.7.2 (createaddition)
+		Create Deep Seas 3.3.0 (create_submarine)
+		Create Diesel Generators 1.21.1-1.3.16 (createdieselgenerators)
+		Create Goggles 6.1.1 (creategoggles)
+		Create Offroad 1.3.3 (offroad)
+		Create Simulated 1.3.3 (simulated)
+		Create Slice & Dice 4.3.4 (sliceanddice)
+		Create: Central Kitchen 2.6.2b (create_central_kitchen)
+		Create: Copycats+ 3.0.11+mc.1.21.1-neoforge (copycats)
+		Create: Dragons Plus 1.11.9 (create_dragons_plus)
+		Create: Enchantment Industry 2.4.2 (create_enchantment_industry)
+		Create: Interiors 0.6.1 (interiors)
+		Create: New Age 1.2.0+mc1.21.1 (create_new_age)
+		Create: Smart Bounds 1.1.0 (smart_bounds)
+		Create: The Factory Must Grow 1.2.0 (tfmg)
+		CreateBetterFps 1.1.5 (createbetterfps)
+		Delight Lib 26.05.18-1.21-neoforge (delightlib)
+		ESL 1.0.3 (esl)
+		Farmer's Delight 1.3.4 (farmersdelight)
+		Flywheel 1.0.6 (flywheel)
+		Forgified Fabric API Base 0.4.42+d1308ded19 (fabric_api_base)
+		Forgified Fabric BlockView API (v2) 1.0.10+9afaaf8c19 (fabric_block_view_api_v2)
+		Forgified Fabric Renderer API (v1) 3.4.1+9125b6dc19 (fabric_renderer_api_v1)
+		Forgified Fabric Rendering Data Attachment (v1) 0.3.48+73761d2e19 (fabric_rendering_data_attachment_v1)
+		Fusion 1.2.12 (fusion)
+		Iris 1.8.14-beta.1+mc1.21.1 (iris)
+		Iris Flywheel Compat 2.4.0 (irisflw)
+		Kotlin For Forge 5.13.0 (kotlinforforge)
+		Lithostitched 1.8.1 (lithostitched)
+		Minecraft 1.21.1 (minecraft)
+		Moog's Structure Lib 4.1.0 (moogs_structures)
+		MoogsOceanStructures 1.2.0 (mos)
+		More Delight 26.05.20a-1.21-neoforge (moredelight)
+		NeoForge 21.1.268 (neoforge)
+		Ponder 1.0.82+mc1.21.1 (ponder)
+		Sable 2.0.6 (sable)
+		Sable Companion 1.6.0 (sablecompanion)
+		Sodium 0.8.13+mc1.21.1 (sodium)
+		Tectonic 3.0.28 (tectonic)
+		Terralith 2.6.2 (terralith)
+		Veil 4.3.2 (veil)
+[00:23:26] [main] [net.neoforged.fml.loading.moddiscovery.ModFile/ERROR]: Access transformer file accesstransformer.cfg provided by mod irisflw does not exist!
+[00:23:27] [main] [mixin/INFO]: Compatibility level set to JAVA_17
+[00:23:27] [main] [mixin/INFO]: Compatibility level set to JAVA_21
+[00:23:27] [main] [cpw.mods.modlauncher.LaunchServiceHandler/INFO]: Launching target 'forgeclient' with arguments [--version, 1.21.1, --gameDir, C:\Users\mauno\AppData\Roaming\ModrinthApp\profiles\AAAAAAAAAAAAAA EVERYTHING IS ON FIRE, --assetsDir, C:\Users\mauno\AppData\Roaming\ModrinthApp\meta\assets, --uuid, 91844094e6624213803cf792d8927ddf, --username, Kristorirapu, --assetIndex, 17, --accessToken, ❄❄❄❄❄❄❄❄, --clientId, c4502edb-87c6-40cb-b595-64a280cf8906, --xuid, 0, --userType, msa, --versionType, release, --width, 854, --height, 480]
+[00:23:28] [main] [mixin/WARN]: Reference map 'aeronautics.refmap.json' for aeronautics.mixins.json could not be read. If this is a development environment you can ignore this message
+[00:23:28] [main] [mixin/WARN]: Reference map 'iris.refmap.json' for mixins.iris.json could not be read. If this is a development environment you can ignore this message
+[00:23:28] [main] [mixin/WARN]: Reference map 'iris.refmap.json' for mixins.iris.fantastic.json could not be read. If this is a development environment you can ignore this message
+[00:23:28] [main] [mixin/WARN]: Reference map 'iris.refmap.json' for mixins.iris.vertexformat.json could not be read. If this is a development environment you can ignore this message
+[00:23:28] [main] [mixin/WARN]: Reference map 'iris.refmap.json' for iris-batched-entity-rendering.mixins.json could not be read. If this is a development environment you can ignore this message
+[00:23:28] [main] [mixin/WARN]: Reference map 'iris.refmap.json' for mixins.iris.compat.sodium.json could not be read. If this is a development environment you can ignore this message
+[00:23:28] [main] [mixin/WARN]: Reference map 'simulated.refmap.json' for simulated.mixins.json could not be read. If this is a development environment you can ignore this message
+[00:23:28] [main] [mixin/WARN]: Reference map 'createdieselgenerators.refmap.json' for createdieselgenerators.mixins.json could not be read. If this is a development environment you can ignore this message
+[00:23:28] [main] [mixin/WARN]: Reference map 'createbetterfps.refmap.json' for createbetterfps.mixins.json could not be read. If this is a development environment you can ignore this message
+[00:23:28] [main] [Sodium/INFO]: Loaded configuration file for Sodium: 45 options available, 1 override(s) found
+[00:23:28] [main] [mixin/WARN]: Reference map 'tfmg.refmap.json' for tfmg.mixins.json could not be read. If this is a development environment you can ignore this message
+[00:23:28] [main] [mixin/WARN]: Reference map 'offroad.refmap.json' for offroad.mixins.json could not be read. If this is a development environment you can ignore this message
+[00:23:28] [main] [mixin/WARN]: Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message
+[00:23:28] [main] [dev.ryanhcode.sable.mixin.AbstractSableMixinPlugin/INFO]: Using Sodium renderer mixins
+[00:23:28] [main] [dev.ryanhcode.sable.mixin.AbstractSableMixinPlugin/INFO]: Using Sodium renderer mixins
+[00:23:29] [main] [mixin/WARN]: Error loading class: com/portingdeadmods/cable_facades/events/GameClientEvents$2 (java.lang.ClassNotFoundException: com.portingdeadmods.cable_facades.events.GameClientEvents$2)
+[00:23:29] [main] [mixin/WARN]: Error loading class: com/direwolf20/justdirethings/client/renderers/OurRenderTypes (java.lang.ClassNotFoundException: com.direwolf20.justdirethings.client.renderers.OurRenderTypes)
+[00:23:29] [main] [mixin/WARN]: Error loading class: mekanism/client/render/entity/RenderFlame (java.lang.ClassNotFoundException: mekanism.client.render.entity.RenderFlame)
+[00:23:29] [main] [mixin/WARN]: Error loading class: mekanism/client/render/armor/MekaSuitArmor (java.lang.ClassNotFoundException: mekanism.client.render.armor.MekaSuitArmor)
+[00:23:29] [main] [mixin/WARN]: Error loading class: mekanism/client/render/lib/effect/BillboardingEffectRenderer (java.lang.ClassNotFoundException: mekanism.client.render.lib.effect.BillboardingEffectRenderer)
+[00:23:29] [main] [mixin/WARN]: Error loading class: blusunrize/immersiveengineering/client/utils/IEGLShaders (java.lang.ClassNotFoundException: blusunrize.immersiveengineering.client.utils.IEGLShaders)
+[00:23:29] [main] [Sodium/WARN]: Force-disabling mixin 'features.render.world.sky.ClientLevelMixin' as rule 'mixin.features.render.world.sky' (added by mods [iris]) disables it and children
+[00:23:29] [main] [Sodium/WARN]: Force-disabling mixin 'features.render.world.sky.FogRendererMixin' as rule 'mixin.features.render.world.sky' (added by mods [iris]) disables it and children
+[00:23:29] [main] [Sodium/WARN]: Force-disabling mixin 'features.render.world.sky.LevelRendererMixin' as rule 'mixin.features.render.world.sky' (added by mods [iris]) disables it and children
+[00:23:31] [main] [mixin/WARN]: Error loading class: io/github/cotrin8672/cem/content/block/harvester/EnchantableHarvesterMovementBehaviour (java.lang.ClassNotFoundException: io.github.cotrin8672.cem.content.block.harvester.EnchantableHarvesterMovementBehaviour)
+[00:23:31] [main] [mixin/WARN]: @Mixin target io.github.cotrin8672.cem.content.block.harvester.EnchantableHarvesterMovementBehaviour was not found sliceanddice.mixins.json:EnchantableHarvesterMovementBehaviourMixin from mod sliceanddice
+[00:23:32] [main] [mixin/WARN]: Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org.jetbrains.annotations.ApiStatus$ScheduledForRemoval)
+[00:23:32] [main] [MixinExtras|Service/INFO]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
+WARN StatusConsoleListener Error parsing URI C:\Users\mauno\AppData\Roaming\ModrinthApp\meta\log_configs\client-1.12.xml
+WARN StatusConsoleListener Advanced terminal features are not available in this environment
+[00:23:35] [Datafixer Bootstrap/INFO] [mojang/DataFixerBuilder]: 229 Datafixer optimizations took 562 milliseconds
+[00:23:43] [Render thread/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/C:/Users/mauno/AppData/Roaming/ModrinthApp/meta/libraries/net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-srg.jar%23222!/assets/.mcassetsroot' uses unexpected schema
+[00:23:43] [Render thread/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/C:/Users/mauno/AppData/Roaming/ModrinthApp/meta/libraries/net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-srg.jar%23222!/data/.mcassetsroot' uses unexpected schema
+[00:23:43] [Render thread/INFO] [mojang/YggdrasilAuthenticationService]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[00:23:43] [Render thread/INFO] [minecraft/Minecraft]: Setting user: Kristorirapu
+[00:23:44] [Render thread/INFO] [minecraft/Minecraft]: Backend library: LWJGL version 3.3.3+5
+[00:23:44] [Render thread/INFO] [mojang/Window]: OpenGL Vendor: NVIDIA Corporation
+[00:23:44] [Render thread/INFO] [mojang/Window]: OpenGL Renderer: NVIDIA GeForce RTX 3060 Ti/PCIe/SSE2
+[00:23:44] [Render thread/INFO] [mojang/Window]: OpenGL Version: 4.6.0 NVIDIA 621.40
+[00:23:44] [Render thread/INFO] [Sodium-NvidiaWorkarounds/]: Modifying OpenGL context to apply workarounds for the NVIDIA graphics driver...
+[00:23:44] [Render thread/INFO] [Sodium-NvidiaWorkarounds/]: Enabling GL_DEBUG_OUTPUT_SYNCHRONOUS to force the NVIDIA driver to disable threaded command submission
+[00:23:44] [Render thread/INFO] [Iris/]: Debug functionality is disabled.
+[00:23:44] [Render thread/INFO] [Iris/]: OpenGL 4.5 detected, enabling DSA.
+[00:23:44] [ForkJoinPool.commonPool-worker-2/WARN] [Iris/]: [Iris Update Check] This version doesn't have an update index, skipping.
+[00:23:44] [Render thread/INFO] [Iris/]: Shaders are disabled because no valid shaderpack is selected
+[00:23:45] [modloading-worker-0/INFO] [Veil/]: Veil is initializing.
+[00:23:45] [modloading-worker-0/INFO] [co.ax.de.ap.DelightAddon/]: Delight Lib initialized for: moredelight
+[00:23:45] [modloading-worker-0/INFO] [or.an.cn.CreateNewAge/]: Hello 1.21.1 Create!
+[00:23:45] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.door.CopycatDoorBlock
+[00:23:45] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.door.CopycatDoorBlock
+[00:23:45] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.door.CopycatDoorBlock
+[00:23:45] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useWithoutItem in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.door.CopycatDoorBlock
+[00:23:45] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.fluid_pipe.CopycatGlassFluidPipeBlock
+[00:23:45] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.fluid_pipe.CopycatGlassFluidPipeBlock
+[00:23:45] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.fluid_pipe.CopycatGlassFluidPipeBlock
+[00:23:45] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useWithoutItem in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.fluid_pipe.CopycatGlassFluidPipeBlock
+[00:23:45] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.sliding_door.CopycatSlidingDoorBlock
+[00:23:45] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.sliding_door.CopycatSlidingDoorBlock
+[00:23:45] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.sliding_door.CopycatSlidingDoorBlock
+[00:23:45] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useWithoutItem in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.sliding_door.CopycatSlidingDoorBlock
+[00:23:45] [modloading-worker-0/INFO] [ne.ne.ne.co.NeoForgeMod/NEOFORGE-MOD]: NeoForge mod loading, version 21.1.268, for MC 1.21.1
+[00:23:45] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-neoforge.mixins.json:foundation.copycat.multistate.MultiStateCopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.foundation.copycat.multistate.MultiStateCopycatBlock
+[00:23:45] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-neoforge.mixins.json:foundation.copycat.multistate.MultiStateCopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.foundation.copycat.multistate.MultiStateCopycatBlock
+[00:23:45] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-neoforge.mixins.json:foundation.copycat.multistate.MultiStateCopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.foundation.copycat.multistate.MultiStateCopycatBlock
+[00:23:45] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useWithoutItem in copycats-neoforge.mixins.json:foundation.copycat.multistate.MultiStateCopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.foundation.copycat.multistate.MultiStateCopycatBlock
+[00:23:45] [modloading-worker-0/INFO] [irisflw/]: IrisFLW backends initialized: dev.engine_room.flywheel.lib.backend.SimpleBackend@a0e6cfd
+[00:23:46] [modloading-worker-0/INFO] [co.ax.de.DelightLib/]: Delight Lib loaded
+[00:23:46] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.foundation.copycat.CCCopycatBlock
+[00:23:46] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.foundation.copycat.CCCopycatBlock
+[00:23:46] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.foundation.copycat.CCCopycatBlock
+[00:23:46] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useWithoutItem in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.foundation.copycat.CCCopycatBlock
+[00:23:46] [modloading-worker-0/INFO] [co.si.cr.Create/]: Create 6.0.10 initializing! Commit hash: ac0c444d9828da3453ae8cc65338e8de063286fb
+[00:23:46] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.button.CopycatButtonBlock
+[00:23:46] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.button.CopycatButtonBlock
+[00:23:46] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.button.CopycatButtonBlock
+[00:23:46] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useWithoutItem in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.button.CopycatButtonBlock
+[00:23:46] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.fence.CopycatFenceBlock
+[00:23:46] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.fence.CopycatFenceBlock
+[00:23:46] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.fence.CopycatFenceBlock
+[00:23:46] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useWithoutItem in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.fence.CopycatFenceBlock
+[00:23:47] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.fence_gate.CopycatFenceGateBlock
+[00:23:47] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.fence_gate.CopycatFenceGateBlock
+[00:23:47] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.fence_gate.CopycatFenceGateBlock
+[00:23:47] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useWithoutItem in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.fence_gate.CopycatFenceGateBlock
+[00:23:47] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.ladder.CopycatLadderBlock
+[00:23:47] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.ladder.CopycatLadderBlock
+[00:23:47] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.ladder.CopycatLadderBlock
+[00:23:47] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useWithoutItem in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.ladder.CopycatLadderBlock
+[00:23:47] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.pressure_plate.CopycatPressurePlateBlock
+[00:23:47] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.pressure_plate.CopycatPressurePlateBlock
+[00:23:47] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.pressure_plate.CopycatPressurePlateBlock
+[00:23:47] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useWithoutItem in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.pressure_plate.CopycatPressurePlateBlock
+[00:23:47] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.pressure_plate.CopycatWeightedPressurePlate
+[00:23:47] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.pressure_plate.CopycatWeightedPressurePlate
+[00:23:47] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.pressure_plate.CopycatWeightedPressurePlate
+[00:23:47] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useWithoutItem in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.pressure_plate.CopycatWeightedPressurePlate
+[00:23:47] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.stairs.CopycatStairsBlock
+[00:23:47] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.stairs.CopycatStairsBlock
+[00:23:47] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.stairs.CopycatStairsBlock
+[00:23:47] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useWithoutItem in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.stairs.CopycatStairsBlock
+[00:23:47] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.trapdoor.CopycatTrapdoorBlock
+[00:23:47] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.trapdoor.CopycatTrapdoorBlock
+[00:23:47] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.trapdoor.CopycatTrapdoorBlock
+[00:23:47] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useWithoutItem in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.trapdoor.CopycatTrapdoorBlock
+[00:23:47] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.wall.CopycatWallBlock
+[00:23:47] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.wall.CopycatWallBlock
+[00:23:47] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.wall.CopycatWallBlock
+[00:23:47] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useWithoutItem in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.wall.CopycatWallBlock
+[00:23:47] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.shaft.CopycatShaftBlock
+[00:23:47] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.shaft.CopycatShaftBlock
+[00:23:47] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.shaft.CopycatShaftBlock
+[00:23:47] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useWithoutItem in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.shaft.CopycatShaftBlock
+[00:23:47] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-neoforge.mixins.json:foundation.copycat.multistate.MultiStateCopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.cogwheel.CopycatCogWheelBlock
+[00:23:47] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-neoforge.mixins.json:foundation.copycat.multistate.MultiStateCopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.cogwheel.CopycatCogWheelBlock
+[00:23:47] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-neoforge.mixins.json:foundation.copycat.multistate.MultiStateCopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.cogwheel.CopycatCogWheelBlock
+[00:23:47] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useWithoutItem in copycats-neoforge.mixins.json:foundation.copycat.multistate.MultiStateCopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.cogwheel.CopycatCogWheelBlock
+[00:23:47] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.fluid_pipe.CopycatFluidPipeBlock
+[00:23:47] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.fluid_pipe.CopycatFluidPipeBlock
+[00:23:47] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.fluid_pipe.CopycatFluidPipeBlock
+[00:23:47] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useWithoutItem in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.fluid_pipe.CopycatFluidPipeBlock
+[00:23:48] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.pane.CopycatPaneBlock
+[00:23:48] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.pane.CopycatPaneBlock
+[00:23:48] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.pane.CopycatPaneBlock
+[00:23:48] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useWithoutItem in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.pane.CopycatPaneBlock
+[00:23:48] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method onLoad in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockEntityMixin from mod copycats because it already exists in com.copycatsplus.copycats.foundation.copycat.CCCopycatBlockEntity
+[00:23:48] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method onLoad in copycats-neoforge.mixins.json:foundation.copycat.multistate.MultiStateCopycatBlockEntityMixin from mod copycats because it already exists in com.copycatsplus.copycats.foundation.copycat.multistate.MultiStateCopycatBlockEntity
+[00:23:48] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method onLoad in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockEntityMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.shaft.CopycatShaftBlockEntity
+[00:23:48] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method onLoad in copycats-neoforge.mixins.json:foundation.copycat.multistate.MultiStateCopycatBlockEntityMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.cogwheel.CopycatCogWheelBlockEntity
+[00:23:48] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method onLoad in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockEntityMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.fluid_pipe.CopycatFluidPipeBlockEntity
+[00:23:48] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method onLoad in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockEntityMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.fluid_pipe.CopycatStraightPipeBlockEntity
+[00:23:48] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method onLoad in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockEntityMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.sliding_door.CopycatSlidingDoorBlockEntity
+[00:23:49] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method onLoad in copycats-common.mixins.json:foundation.copycat.CopycatBlockEntityMixin from mod copycats because it already exists in com.simibubi.create.content.decoration.copycat.CopycatBlockEntity
+[00:23:49] [modloading-worker-0/INFO] [th.ko.ne.te.KotlinForForge/]: Kotlin For Forge Enabled!
+[00:23:49] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-common.mixins.json:copycat.step.CopycatStepBlockMixin from mod copycats because it already exists in com.simibubi.create.content.decoration.copycat.CopycatStepBlock
+[00:23:49] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-common.mixins.json:copycat.panel.CopycatPanelBlockMixin from mod copycats because it already exists in com.simibubi.create.content.decoration.copycat.CopycatPanelBlock
+[00:23:49] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-common.mixins.json:copycat.panel.CopycatPanelBlockMixin from mod copycats because it already exists in com.simibubi.create.content.decoration.copycat.CopycatPanelBlock
+[00:23:49] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-common.mixins.json:copycat.panel.CopycatPanelBlockMixin from mod copycats because it already exists in com.simibubi.create.content.decoration.copycat.CopycatPanelBlock
+[00:23:52] [modloading-worker-0/INFO] [creategoggles/]: CreateGoggles init
+[00:23:52] [modloading-worker-0/INFO] [Create: Interiors/]: Create: Interiors v0.6.1 initializing! Create version: 6.0.10 on platform: NeoForge
+[00:23:52] [modloading-worker-0/INFO] [creategoggles/]: cgitems
+[00:23:52] [modloading-worker-0/INFO] [creategoggles/]: cgblockentities
+[00:23:52] [modloading-worker-0/INFO] [creategoggles/]: ResourceKey[minecraft:trim_pattern / creategoggles:goggle]
+[00:23:52] [modloading-worker-0/INFO] [creategoggles/]: ResourceKey[minecraft:trim_material / creategoggles:goggle_material]
+[00:23:52] [modloading-worker-0/INFO] [creategoggles/]: ResourceKey[minecraft:root / minecraft:trim_pattern]
+[00:23:52] [modloading-worker-0/INFO] [creategoggles/]: CGItemModifiers register false
+[00:23:52] [modloading-worker-0/INFO] [de.ry.sa.Sable/]: Sable loaded!
+[00:23:52] [modloading-worker-0/INFO] [creategoggles/]: CreateGogglesForge init
+[00:23:52] [modloading-worker-0/WARN] [de.ry.sa.Sable/]: NOTE: Sable is loaded with Flywheel. Sable contains extensive shader overrides and a full light-storage replacement. Expect this to cause compatibility issues. If issues arise, please report them to the Sable issue tracker (https://github.com/ryanhcode/sable/issues) instead of the Flywheel issue tracker.
+[00:23:52] [modloading-worker-0/INFO] [co.ma.Ab.CreateAbyss/]: Create Abyss is in development, content disabled in production
+[00:23:53] [modloading-sync-worker/INFO] [co.dr.tf.TFMG/]: [TFMG Remapper] Remapped 0 fluids
+[00:23:55] [modloading-sync-worker/INFO] [co.dr.tf.TFMG/]: [TFMG Remapper] Remapped 5 blocks
+[00:23:56] [modloading-sync-worker/INFO] [co.dr.tf.TFMG/]: [TFMG Remapper] Remapped 5 items
+[00:24:01] [Render thread/INFO] [Veil/]: GL Debug supported
+[00:24:01] [Render thread/INFO] [Iris/]: Hardware information:
+[00:24:01] [Render thread/INFO] [Iris/]: CPU: 16x AMD Ryzen 7 3700X 8-Core Processor 
+[00:24:01] [Render thread/INFO] [Iris/]: GPU: NVIDIA GeForce RTX 3060 Ti/PCIe/SSE2 (Supports OpenGL 4.6.0 NVIDIA 621.40)
+[00:24:01] [Render thread/INFO] [Iris/]: OS: Windows 11 (10.0)
+[00:24:02] [Render thread/INFO] [minecraft/ReloadableResourceManager]: Reloading ResourceManager: vanilla, mod_resources, mod/sodium, mod/atmosphere, mod/fabric_renderer_api_v1, mod/irisflw, mod/copycats, mod/mos, mod/lithostitched, mod/aeronautics, mod/aeronautics_bundled, mod/apollib, mod/neoforge, mod/fabric_block_view_api_v2, mod/iris, mod/veil, mod/simulated, mod/createdieselgenerators, mod/create_new_age, mod/terralith, mod/fusion, mod/createbetterfps, mod/moredelight, mod/tfmg, mod/offroad, mod/tectonic, mod/farmersdelight, mod/chefsdelight, mod/fabric_api_base, mod/kotlinforforge, mod/flywheel, mod/ponder, mod/create, mod/create_dragons_plus, mod/create_central_kitchen, mod/interiors, mod/sable, mod/sablecompanion, mod/delightlib, mod/create_submarine,create_abyss,create_high_seas, mod/smart_bounds, mod/architectury, mod/creategoggles, mod/conditional_mixin, mod/fabric_rendering_data_attachment_v1, mod/moogs_structures, mod/create_enchantment_industry, mod/sliceanddice, mod/createaddition, mod/esl
+[00:24:02] [NeoForge Version Check/INFO] [ne.ne.fm.VersionChecker/]: [copycats] Starting version check at https://raw.githubusercontent.com/copycats-plus/copycats/multiloader/update.json
+[00:24:02] [NeoForge Version Check/INFO] [ne.ne.fm.VersionChecker/]: [copycats] Found status: AHEAD Current: 3.0.11+mc.1.21.1-neoforge Target: null
+[00:24:02] [NeoForge Version Check/INFO] [ne.ne.fm.VersionChecker/]: [create] Starting version check at https://api.modrinth.com/updates/create/forge_updates.json?neoforge=only
+[00:24:02] [Worker-Main-14/INFO] [minecraft/UnihexProvider]: Found unifont_all_no_pua-15.1.05.hex, loading
+[00:24:02] [NeoForge Version Check/INFO] [ne.ne.fm.VersionChecker/]: [create] Found status: OUTDATED Current: 6.0.10 Target: 6.0.10+mc1.21.1
+[00:24:02] [NeoForge Version Check/INFO] [ne.ne.fm.VersionChecker/]: [sliceanddice] Starting version check at https://api.modrinth.com/updates/slice-and-dice/forge_updates.json?neoforge=only
+[00:24:03] [NeoForge Version Check/INFO] [ne.ne.fm.VersionChecker/]: [sliceanddice] Found status: UP_TO_DATE Current: 4.3.4 Target: null
+[00:24:03] [Worker-Main-10/INFO] [minecraft/UnihexProvider]: Found unifont_jp_patch-15.1.05.hex, loading
+[00:24:03] [Worker-Main-8/WARN] [minecraft/SpriteLoader]: Texture create_submarine:block/rockcutting_base with size 51x84 limits mip level from 4 to 0
+[00:24:03] [Worker-Main-7/ERROR] [minecraft/ModelManager]: Failed to load model tfmg:models/block/large_transformer/meow.json
+com.google.gson.JsonParseException: Invalid rotation -180.0 found, only -45/-22.5/0/22.5/45 allowed
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.renderer.block.model.BlockElement$Deserializer.getAngle(BlockElement.java:115) ~[client-1.21.1-20240808.144430-srg.jar%23222!/:?] {re:classloading,pl:accesstransformer:B,pl:runtimedistcleaner:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.renderer.block.model.BlockElement$Deserializer.getRotation(BlockElement.java:104) ~[client-1.21.1-20240808.144430-srg.jar%23222!/:?] {re:classloading,pl:accesstransformer:B,pl:runtimedistcleaner:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.renderer.block.model.BlockElement$Deserializer.deserialize(BlockElement.java:84) ~[client-1.21.1-20240808.144430-srg.jar%23222!/:?] {re:classloading,pl:accesstransformer:B,pl:runtimedistcleaner:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.renderer.block.model.BlockElement$Deserializer.deserialize(BlockElement.java:76) ~[client-1.21.1-20240808.144430-srg.jar%23222!/:?] {re:classloading,pl:accesstransformer:B,pl:runtimedistcleaner:A}
+	at MC-BOOTSTRAP/com.google.gson@2.10.1/com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.1.jar%23176!/:?] {}
+	at MC-BOOTSTRAP/com.google.gson@2.10.1/com.google.gson.Gson.fromJson(Gson.java:1227) ~[gson-2.10.1.jar%23176!/:?] {}
+	at MC-BOOTSTRAP/com.google.gson@2.10.1/com.google.gson.Gson.fromJson(Gson.java:1329) ~[gson-2.10.1.jar%23176!/:?] {}
+	at MC-BOOTSTRAP/com.google.gson@2.10.1/com.google.gson.Gson.fromJson(Gson.java:1300) ~[gson-2.10.1.jar%23176!/:?] {}
+	at MC-BOOTSTRAP/com.google.gson@2.10.1/com.google.gson.internal.bind.TreeTypeAdapter$GsonContextImpl.deserialize(TreeTypeAdapter.java:179) ~[gson-2.10.1.jar%23176!/:?] {}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.renderer.block.model.BlockModel$Deserializer.getElements(BlockModel.java:409) ~[client-1.21.1-20240808.144430-srg.jar%23222!/:?] {re:classloading,pl:runtimedistcleaner:A,re:mixin,pl:runtimedistcleaner:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.renderer.block.model.BlockModel$Deserializer.deserialize(BlockModel.java:338) ~[client-1.21.1-20240808.144430-srg.jar%23222!/:?] {re:classloading,pl:runtimedistcleaner:A,re:mixin,pl:runtimedistcleaner:A}
+	at TRANSFORMER/neoforge@21.1.268/net.neoforged.neoforge.client.model.ExtendedBlockModelDeserializer.deserialize(ExtendedBlockModelDeserializer.java:51) ~[neoforge-21.1.268-universal.jar%23223!/:?] {re:mixin,re:classloading,pl:mixin:APP:fusion.mixins.json:BlockModelDeserializerMixin from mod fusion,pl:mixin:A}
+	at TRANSFORMER/neoforge@21.1.268/net.neoforged.neoforge.client.model.ExtendedBlockModelDeserializer.deserialize(ExtendedBlockModelDeserializer.java:37) ~[neoforge-21.1.268-universal.jar%23223!/:?] {re:mixin,re:classloading,pl:mixin:APP:fusion.mixins.json:BlockModelDeserializerMixin from mod fusion,pl:mixin:A}
+	at MC-BOOTSTRAP/com.google.gson@2.10.1/com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.1.jar%23176!/:?] {}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.util.GsonHelper.fromNullableJson(GsonHelper.java:525) ~[client-1.21.1-20240808.144430-srg.jar%23222!/:?] {re:classloading}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.util.GsonHelper.fromJson(GsonHelper.java:532) ~[client-1.21.1-20240808.144430-srg.jar%23222!/:?] {re:classloading}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.util.GsonHelper.fromJson(GsonHelper.java:582) ~[client-1.21.1-20240808.144430-srg.jar%23222!/:?] {re:classloading}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.renderer.block.model.BlockModel.fromStream(BlockModel.java:83) ~[client-1.21.1-20240808.144430-srg.jar%23222!/:?] {re:mixin,pl:accesstransformer:B,pl:runtimedistcleaner:A,re:classloading,pl:accesstransformer:B,pl:mixin:APP:fusion.mixins.json:BlockModelMixin from mod fusion,pl:mixin:A,pl:runtimedistcleaner:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.resources.model.ModelManager.lambda$loadBlockModels$8(ModelManager.java:144) ~[client-1.21.1-20240808.144430-srg.jar%23222!/:?] {re:mixin,pl:runtimedistcleaner:A,re:classloading,pl:mixin:APP:veil.resource.mixins.json:accessor.ResourceModelManagerAccessor from mod veil,pl:mixin:APP:fusion.mixins.json:ModelManagerMixin from mod fusion,pl:mixin:A,pl:runtimedistcleaner:A}
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(Unknown Source) [?:?] {}
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.exec(Unknown Source) [?:?] {}
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(Unknown Source) [?:?] {}
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(Unknown Source) [?:?] {}
+	at java.base/java.util.concurrent.ForkJoinPool.scan(Unknown Source) [?:?] {re:computing_frames}
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(Unknown Source) [?:?] {re:computing_frames}
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(Unknown Source) [?:?] {}
+[00:24:06] [Worker-Main-7/WARN] [minecraft/ModelBakery]: Unable to load model: 'minecraft:block_block' referenced from: tfmg:block/electric_diode/block: java.io.FileNotFoundException: minecraft:models/block_block.json
+[00:24:11] [Worker-Main-7/WARN] [minecraft/ModelManager]: Missing textures in model tfmg:block/fuse_block/fuse#standalone:
+    minecraft:textures/atlas/blocks.png:tfmg:block/fuse_block
+[00:24:11] [Worker-Main-7/WARN] [minecraft/ModelManager]: Missing textures in model tfmg:constantan_truss#axis=y,waterlogged=false:
+    minecraft:textures/atlas/blocks.png:tfmg:block/constantan_truss_truss
+[00:24:11] [Worker-Main-7/WARN] [minecraft/ModelManager]: Missing textures in model tfmg:constantan_truss#axis=z,waterlogged=true:
+    minecraft:textures/atlas/blocks.png:tfmg:block/constantan_truss_truss
+[00:24:11] [Worker-Main-7/WARN] [minecraft/ModelManager]: Missing textures in model tfmg:constantan_truss#axis=x,waterlogged=true:
+    minecraft:textures/atlas/blocks.png:tfmg:block/constantan_truss_truss
+[00:24:11] [Worker-Main-7/WARN] [minecraft/ModelManager]: Missing textures in model tfmg:constantan_truss#inventory:
+    minecraft:textures/atlas/blocks.png:tfmg:block/constantan_truss_truss
+[00:24:11] [Render thread/INFO] [Veil/]: Loaded 0 shader redirects, 0 replacements
+[00:24:11] [Render thread/INFO] [Veil/]: Loaded 30 shaders from: pinwheel/shaders/program
+[00:24:11] [Worker-Main-14/INFO] [co.mr.cr.CreateAddition/]: Create Crafts
+Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_enchantment_industry:ender_woven_bag
+[00:24:21] [Worker-Main-11/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_enchantment_industry:blocks/affix_augmentor - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_enchantment_industry:affix_augmentor
+[00:24:21] [Worker-Main-11/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_enchantment_industry:blocks/brass_bookshelf - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_enchantment_industry:brass_bookshelf
+[00:24:21] [Worker-Main-11/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_enchantment_industry:blocks/gem_cutter - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_enchantment_industry:gem_cutter
+[00:24:21] [Worker-Main-11/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_enchantment_industry:blocks/infuser - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_enchantment_industry:infuser
+[00:24:21] [Worker-Main-11/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_enchantment_industry:blocks/creative_bookshelf - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_enchantment_industry:creative_bookshelf
+[00:24:21] [Worker-Main-11/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:createdieselgenerators:blocks/andesite_girder_strut - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: createdieselgenerators:andesite_girder_strut
+[00:24:23] [Render thread/INFO] [minecraft/RecipeManager]: Loaded 4672 recipes
+[00:24:23] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 3752 advancements
+[00:24:23] [Render thread/INFO] [co.dr.tf.TFMG/]: Added 8 Engine Fuel Types
+[00:24:27] [Render thread/INFO] [Slice
+
+# Process exited with status: exitcode=0
